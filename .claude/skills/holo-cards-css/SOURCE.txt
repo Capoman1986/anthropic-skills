@@ -1,0 +1,3 @@
+Source: https://github.com/simeydotme/pokemon-cards-css (commit acb1197, 2025-12-15), GPL-3.0, Simon Goellner.
+SKILL.md written for this skill set. source/css, source/img (subset of public/img), source/svelte copied unchanged.
+source/vanilla/holo-card.js = framework-free port of Card.svelte pointer logic (GPL-3.0, derived work); example.html and welcome-card.svg written for this skill set. Tested in headless Chrome.

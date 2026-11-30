@@ -1,0 +1,2 @@
+Source: https://github.com/pmndrs/react-three-fiber (commit d74622e, 2026-10-14, @react-three/fiber 9.8.1), MIT, Poimandres.
+SKILL.md written for this skill set. references/ = selected docs/*.mdx renamed to .md, unchanged.

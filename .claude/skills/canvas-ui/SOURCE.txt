@@ -1,0 +1,2 @@
+Source: https://github.com/DavidHDev/canvas-ui (commit 51a0c07, 2026-11-27), MIT + Commons Clause, David Haz.
+SKILL.md written for this skill set. references/components.md = public/llms.txt unchanged.

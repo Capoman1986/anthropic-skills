@@ -1,0 +1,2 @@
+Source: https://github.com/ruucm/shadergradient (commit 68bdd74, 2026-09-23), MIT (stated in README), ruucm and stone-skipper.
+SKILL.md written for this skill set. references/react.md = README.md, references/vue.md = packages/shadergradient-vue/README.md, unchanged.

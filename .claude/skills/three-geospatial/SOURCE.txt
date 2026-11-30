@@ -1,0 +1,2 @@
+Source: https://github.com/takram-design-engineering/three-geospatial (commit b012ad0, 2026-05-27), MIT, Shota Matsuda / Takram.
+SKILL.md written for this skill set. references/ = package READMEs and atmosphere WEBGPU.md, examples/ = storybook files, unchanged.

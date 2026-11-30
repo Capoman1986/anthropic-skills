@@ -1,0 +1,2 @@
+Source: https://github.com/PavelDoGreat/WebGL-Fluid-Simulation (commit a2d2929, 2024-11-12), MIT, Pavel Dobryakov.
+source/fluid.js = script.js modified for embedding: promo popup, analytics and dat.GUI removed; FLUID_CONFIG / FLUID_OPTIONS / FLUID_CANVAS added; hover mode, PALETTE and optional checkerboard added. Tested in headless Chrome. source/LDR_LLL1_0.png unchanged. SKILL.md written for this skill set.

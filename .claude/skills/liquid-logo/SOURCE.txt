@@ -1,0 +1,3 @@
+Sources: https://github.com/paper-design/liquid-logo (commit 689bb38, 2026-04-20), PolyForm Shield 1.0.0 - references/paper-liquid-logo/ copied unchanged with its LICENSE, for reference only.
+https://github.com/paper-design/shaders (main, @paper-design/shaders-react 0.0.82), Apache-2.0 - references/liquid-metal.tsx (packages/shaders-react/src/shaders/liquid-metal.tsx) and references/liquid-metal-params.ts (docs/src/shader-defs/liquid-metal-def.ts) copied unchanged; LICENSE-paper-shaders and NOTICE-paper-shaders included.
+SKILL.md written for this skill set.

@@ -1,0 +1,2 @@
+Source: https://github.com/MengTo/threeui (commit 68802d5, 2026-09-01), MIT (code), OFL 1.1 (fonts), Meng To / Design+Code.
+SKILL.md written for this skill set. references/catalog.md generated from src/data/shaders.tsx and src/package-components (export names). License notes copied unchanged.

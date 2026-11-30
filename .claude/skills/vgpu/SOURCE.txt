@@ -1,0 +1,2 @@
+Source: https://github.com/vercel-labs/vgpu (commit 773351f, 2026-10-16), MIT, Vercel.
+Official skill from skills/vgpu, copied unchanged.

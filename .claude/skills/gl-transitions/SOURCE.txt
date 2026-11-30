@@ -1,0 +1,2 @@
+Source: https://github.com/gl-transitions/gl-transitions (commit bc72526, 2026-11-29), MIT.
+Official skill from skills/gl-transitions, copied unchanged, except references/catalog.md: the repo generates it at publish time, so it was generated here from the headers of transitions/*.glsl on main (446 transitions, package version 3.4.0 on main). The SKILL.md text mentions 125 transitions and @2 CDN URLs; if a name from the catalog is missing in the installed package, check node_modules/gl-transitions/gl-transitions.json for what that version ships.

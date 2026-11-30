@@ -1,0 +1,2 @@
+Source: https://github.com/basementstudio/shader-lab (commit 58b9d58, 2026-11-06), Apache-2.0, basement.studio.
+SKILL.md written for this skill set. references/runtime.md = README.md (runtime package docs), references/mcp.md = packages/shader-lab-mcp/README.md, unchanged.

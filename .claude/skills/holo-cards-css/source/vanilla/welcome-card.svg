@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="921" viewBox="0 0 660 921">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1b2f"/><stop offset="1" stop-color="#3a2f5c"/></linearGradient></defs>
+  <rect width="660" height="921" rx="30" fill="#e9d9a8"/>
+  <rect x="26" y="26" width="608" height="869" rx="18" fill="url(#g)"/>
+  <text x="330" y="190" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#f4e9c8" letter-spacing="6">WELCOME</text>
+  <circle cx="330" cy="420" r="150" fill="none" stroke="#f4e9c8" stroke-width="3"/>
+  <text x="330" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="120" fill="#f4e9c8">15%</text>
+  <text x="330" y="690" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#d9cfee">off your first visit</text>
+  <text x="330" y="830" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#a99cc9" letter-spacing="4">CODE  HELLO15</text>
+</svg>

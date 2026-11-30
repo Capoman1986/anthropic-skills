@@ -1,0 +1,2 @@
+Source: https://github.com/chenglou/pretext (commit 6ed1edd, 2026-11-18), MIT.
+SKILL.md written for this skill set. references/api.md = README.md, references/markdown-chat.md = pages/demos/markdown-chat.md, unchanged.

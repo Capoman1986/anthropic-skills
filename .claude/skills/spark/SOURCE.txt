@@ -1,0 +1,2 @@
+Source: https://github.com/sparkjsdev/spark (commit f94964a, 2026-11-19), MIT, World Labs.
+SKILL.md written for this skill set. references/ = selected files from docs/docs, examples/ = 4 folders copied unchanged from examples/.

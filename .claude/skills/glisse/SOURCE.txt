@@ -1,0 +1,2 @@
+Source: https://github.com/0kzh/glisse (commit cd25dc8, 2026-11-30), MIT, Kelvin Zhang.
+Official skill from skills/glisse, copied unchanged.

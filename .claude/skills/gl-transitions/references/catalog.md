@@ -1,0 +1,937 @@
+# gl-transitions catalog
+
+446 transitions in the repo's main branch (package 3.4.0), generated from the `// Author/License/Description/Tags/Preview` headers and `uniform` defaults in `transitions/*.glsl` (repo gl-transitions/gl-transitions). Preview any one at `https://gl-transitions.com/editor/<Name>`.
+
+## By tag
+
+- **3d**: Accordion, AccretionDisk, Anaglyph, Blossom, BookFlip, ButterflyFlight, CardDeal, Clothesline, CoinSettle, CorePunch, Crankshaft, Crumple, Cube, CurtainRise, Curtains, CylinderRoll, Deinterleave, DominoFall, Donut, Doorway, Drape, FallOver, Flutter, FoilBalloon, Gallery, GlitterDissolve, Globe, GridFlip, HerringboneFold, Inchworm, InsideCube, InvertedPageCurl, JacquardWeave, Kite, PaperFold, PaperPlane, PosterPaste, Prisms, PuzzleCube, Reassemble, RibbonTwist, Runway, SequinStroke, Shatter, Shoal, Simmer, SlitStretch, SlotReels, Sphere, SpinningTop, SplitFlap, Steamroll, Swap, Tableau, TileBlast, TriangleFlip, Tumble, Tunnel, Umbrella, Unbox, WhipTilt, Wrench
+- **abstract**: Alike, Atom, Braid, CloudBanks, Coalesce, ColorFields, FiveTriangles, FoldedInk, Linkup, RoughToFine, SlidingGrid, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, TonalHills, ToneBurst
+- **additive**: PrimaryLights
+- **animal**: FurShake
+- **arrow**: ArrowWipe
+- **artistic**: PaintDissolve
+- **balloon**: FoilBalloon
+- **bands**: Unstack
+- **bars**: EqualizerWipe
+- **beach**: ShoreWash
+- **beat**: KickSnare, Multitude
+- **bend**: Swim
+- **bite**: Bite
+- **black-hole**: AccretionDisk, Merger
+- **blend**: ColorCoords, ColorDistance, CrossZoom, DefocusBlur, DisplacementMap, Dreamy, Fade, FilmDissolve, Fisheye, GlitchBands, GlitchMemories, HeatHaze, Hexagonalize, Kaleidoscope, Morph, MultiplyBlend, Pixelize, Ripple, SlideAwayRight, Swirl, Undercover, WindowBlinds
+- **blinds**: WindowBlinds
+- **blink**: EyeBlink
+- **blob**: GooeyWipe
+- **blocks**: BadBytes, BlockCover, BlockSlide, EuclidSquares, InterlaceWipe, MotionDrift, ProgressiveLoad, QuadtreeBlocks, SnakeBlockWipe, SpiralBlockWipe, TwinDragons, WaterfallWipe, XorSquares
+- **bloom**: BloomDissolve
+- **blot**: FoldedInk
+- **blue**: Luminol
+- **blueprint**: Blueprint
+- **blur**: BokehDissolve, CrossZoom, DefocusBlur, Denoise, EyeBlink, Faint, FrostWipe, KickSnare, Revolve, ShadowPlay, ZoomInOut
+- **boil**: Simmer
+- **bokeh**: BokehDissolve, Swell
+- **bounce**: Bounce, Buffering, DropHop, PopIn, Rebound, SlideProjector, StretchSlide, Unstack
+- **box**: InsetWipe, RectangleCover, RectangleIris, Unbox
+- **boxes**: BoxClose
+- **braid**: Braid
+- **branching**: LichtenbergBurn, LightningRift, ViscousFingers
+- **break**: Snap
+- **breath**: Condensation
+- **brick**: MicroBrickCascade
+- **bricks**: BrickCollapse, Rebound
+- **brush**: BrushWipe, Grisaille, NailPolish, PaintDissolve
+- **bubble**: SoapFilm, SourceSink
+- **bubbles**: PointCharges, Simmer
+- **burn**: BurnThrough, FilmBurn, FlameWipe, GlowDissolve, LichtenbergBurn, UndulatingBurnOut
+- **burst**: Chrysanthemum, CircleBurst
+- **camera**: CameraShake, ParallaxPush, Runway, ShutterWipe
+- **card**: CardDeal, CardSwipe, StrobeToss, Tumble
+- **card-stunt**: CardStunt
+- **cards**: StereoViewer, Subdivide, Toggles
+- **cascade**: MicroBrickCascade, WaterfallWipe
+- **celebration**: Champagne, Chrysanthemum, ColorPowder, Sparkler
+- **cells**: Alike, CellDissolve, ColorFields, FullHouse, Gliders
+- **centrifuge**: Centrifuge
+- **chart**: Streamgraph
+- **chevron**: ArrowWipe
+- **choppy**: StopMotion
+- **chromatic**: ButterflyWaveScrawler, CameraShake, CylinderRoll, FlyEye, GlitchFlicker, GlitchMemories, PixelStretch, SpectralTrails, Squeeze, StripDatamoshGlitch
+- **chromatic-aberration**: LensPush, Refraction
+- **cinematic**: MicroBrickCascade
+- **circle**: CircleBurst, CircleIris, CircleOpen, DiscCascade, LensWipe, RingSpin, RingsWipe, Slipstream, SunDisc, Swell, UndulatingBurnOut, Venn, WaterDrop, XorWipe, ZoomInCircles
+- **circles**: CirclePacking, Ladle, PrimaryLights, Primitives
+- **circular**: GravityLens
+- **clock**: ClockWipe, FilmLeader, RadialWipe, RingsWipe, WedgeWipe
+- **cloud**: ColorPowder
+- **clouds**: CloudBanks, CloudDive
+- **cmyk**: ScreenPrintWipe
+- **codec**: BadBytes, MotionDrift
+- **coffee**: Dunk
+- **collage**: GeometricCollage, RoughToFine
+- **collapse**: BrickCollapse
+- **color**: Alike, Anaglyph, Anodize, BadBytes, BlackLight, BlockCover, CircleBurst, ColorDistance, ColorPanelWipe, ColorPhase, ColorPowder, ColorWrap, CrossProcess, DarkAdapt, DuotoneFade, FadeColor, FadeGrayscale, Filament, FlashFade, GeometricCollage, Grisaille, HsvFade, HueDepth, MeltedCrayons, PhotoDevelop, PrimaryLights, QuadtreeBlocks, Recast, ShadowPlay, ToneBurst, Undercover, Venn
+- **colorful**: Bullseyes
+- **columns**: DoomMelt
+- **comic**: ComicPanels, ImpactFrames, SpeedLines
+- **conformal**: PointCharges, SourceSink
+- **content**: GlassRelief, OutlineTear, Stratify
+- **contour**: ToneBurst
+- **cookie**: Bite
+- **copier**: Photocopy
+- **copies**: Multitude
+- **core**: CorePunch
+- **corner**: CornerPin
+- **corruption**: BadBytes
+- **countdown**: FilmLeader
+- **cover**: BlockCover, FrostWipe, SmokeDissolve
+- **crack**: Craze, Snap, Wrench
+- **cracks**: OutlineCrumble
+- **craft**: HandPlane, MeltedCrayons, SandThrough
+- **crank**: Crankshaft
+- **crawl**: Inchworm
+- **cross**: PlusWipe
+- **crowd**: CardStunt
+- **crumble**: OutlineCrumble
+- **crumbs**: Bite
+- **crystal**: FrostWipe, IceFerns
+- **cube**: Cube, InsideCube
+- **curl**: Donut, FlowDissolve, HandPlane, InvertedPageCurl, SpinningTop
+- **curtain**: Tinsel
+- **curve**: CurvedWipe, Supergraphic
+- **cut**: PaperLayers, Snowflake, Subdivide, Whittle
+- **cutout**: StopMotion
+- **cylinder**: Steamroll
+- **dark**: GravityLens
+- **datamosh**: MotionDrift, StripDatamoshGlitch
+- **day**: GoldenHour, Nightfall
+- **depth**: CloudDive, CorePunch, HueDepth, ParallaxPush
+- **diagonal**: Gliders, MicroBrickCascade
+- **diffusion**: Denoise
+- **digital**: Ascii, CodeRain, ProgressiveLoad
+- **directional**: ArrowWipe, BillowWipe, BlockSlide, CardSwipe, Clothesline, CurvedWipe, DamBreak, Directional, DirectionalEased, DirectionalScaled, DirectionalWarp, DirectionalWipe, Disintegrate, EchoSlide, FlameWipe, Gallery, Inchworm, InsideCube, LensPush, LiquidFill, Nightfall, ParallaxPush, PixelStretch, SawtoothWipe, ShoreWash, Slides, SquaresWipe, Steamroll, StretchSlide, Swim, Vaporize, WaveWipe, WhipPan, Whirlwind
+- **dispersion**: Spectrum
+- **displace**: ColorCoords, DisplacementMap, GlitchDisplace
+- **dissolve**: Anodize, BloomDissolve, Blueprint, BokehDissolve, CellDissolve, CloudDive, Condensation, CrossProcess, Curdle, DiffuseDissolve, DitherDissolve, FilmDissolve, GlassRelief, GlintDissolve, GlitterDissolve, GlowDissolve, MarblingDissolve, NoiseDissolve, PaintDissolve, PerlinDissolve, Pound, RandomSquares, SandDrift, SketchDissolve, SoapFilm, WatercolorDissolve
+- **distort**: AccretionDisk, Bottleneck, ButterflyWaveScrawler, Choppy, ColorCoords, CrazyParametricFun, Curdle, DisplacementMap, Fisheye, FlyEye, Funnel, GalacticYear, GravityLens, HeatHaze, JetStreams, Kaleidoscope, Ladle, LensPush, MarblingDissolve, Merger, Morph, Pound, PowerKaleido, Unstir, Whirlwind, Wormhole
+- **distortion**: FacetedGlass, Refraction, Torsion, Undulate
+- **dive**: Headlong
+- **doors**: Doorway
+- **dots**: Buffering, Halftone, LedWall, Linkup, PolkaDotsCurtain, Swell
+- **dragon**: TwinDragons
+- **drawing**: Blueprint, BoxClose, SketchDissolve
+- **dream**: FalseReflection
+- **drip**: HoneyDrip, MeltedCrayons
+- **drop**: DropHop, TripleMatch
+- **droplets**: Condensation
+- **duotone**: DuotoneFade
+- **dust**: ColorPowder, Disintegrate
+- **eat**: Bite
+- **echo**: EchoSlide
+- **edges**: Blueprint, EdgeGlow, OutlineFill, SketchDissolve
+- **elastic**: Gape, PopIn, StretchSlide
+- **electric**: LichtenbergBurn, LightningRift
+- **energy**: ForceField
+- **explode**: Reassemble, TileBlast
+- **eye**: DarkAdapt, EyeBlink, Faint, Pupil
+- **fabric**: Bleach, Drape, JacquardWeave, PinchLift
+- **facets**: FacetedGlass
+- **fade**: ColorPhase, ColorWrap, EdgeGlow, Fade, FadeColor, FadeGrayscale, Faint, FilmDissolve, FlashFade, HsvFade, MultiplyBlend, Overexposure, PhotoDevelop, RotateScaleFade, SimpleZoom, SimpleZoomOut
+- **fall**: BrickCollapse, Flutter, Snap, Snapshot, WaterfallWipe
+- **falling**: MicroBrickCascade, OutlineCrumble
+- **festival**: Champagne, ColorPowder
+- **fibers**: TigerEye
+- **fibonacci**: Somersault
+- **field**: FieldReversal, PointCharges
+- **fields**: ColorFields
+- **fill**: HoneycombFill, PaintBucket
+- **film**: CrossProcess, FilmBurn, FilmLeader, FilmStrip, SoapFilm
+- **fire**: BurnThrough, FlameWipe
+- **fireworks**: Chrysanthemum, Sparkler
+- **fish**: Shoal
+- **flame**: FlameWipe
+- **flare**: LensFlare, LightStreaks
+- **flash**: DreamyZoom, FlashFade, LightningFlash, Overexposure, SlashSplit, Snapshot, TvTurnOff
+- **flat**: Braid, CloudBanks, Coalesce, ColorFields, FiveTriangles, FoldedInk, Headlong, Linkup, RoughToFine, SlidingGrid, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, TonalHills, ToneBurst
+- **flat-color**: BentRays, EuclidSquares, GoldenAngle, TwinDragons
+- **flicker**: GlitchFlicker, Hologram, SlideProjector
+- **flight**: CloudDive
+- **flip**: BookFlip, CardStunt, Deinterleave, EmptySlot, GlitterDissolve, GridFlip, QuadTurn, Reassemble, RibbonTwist, SequinStroke, SimpleFlip, Somersault, SplitFlap, Subdivide, TileRings, Toggles, TriangleFlip, Tumble
+- **flood**: PaintBucket
+- **floor**: Runway
+- **flow**: DamBreak, FlowDissolve, MotionDrift, Slipstream, SourceSink
+- **flower**: Blossom
+- **fluid**: BillowWipe, FlowDissolve, InkBleed
+- **fly**: ButterflyFlight, Kite, PaperPlane
+- **fly-through**: HueDepth
+- **foam**: Champagne, ShoreWash, WaveWipe
+- **focus**: ProjectorThrow, SlideProjector
+- **fog**: Condensation, CryoJets, SmokeDissolve
+- **foil**: FoilBalloon
+- **fold**: Accordion, ButterflyFlight, CurtainRise, Curtains, Drape, Fold, HerringboneFold, Knead, PaperFold, PaperPlane, PinchLift, Tableau
+- **forensic**: Luminol
+- **fractal**: CirclePacking, LichtenbergBurn, TwinDragons, XorSquares
+- **fragments**: Puzzle, Shatter, TileBlast
+- **frost**: FrostWipe, IceFerns
+- **fur**: FurShake
+- **galaxy**: GalacticYear
+- **gallery**: Gallery
+- **game**: BoxClose, Captcha, EmptySlot, ForceField, FullHouse, Gliders, Minesweeper, Rebound, Toggles, TripleMatch
+- **generation-loss**: Photocopy
+- **generative**: Denoise
+- **geometric**: BentRays, Bullseyes, EuclidSquares, FiveTriangles, GeometricCollage, HingedSquares, ThreeInks, TileConveyor, TriangleFlip, Whirl
+- **geometry**: CirclePacking, GoldenSpiral, HyperbolicMosaic, Somersault
+- **glass**: Condensation, FacetedGlass, GlassRelief, LensWipe, ReededGlass, Shatter
+- **glint**: LightWipe
+- **glints**: GlintDissolve
+- **glitch**: BadBytes, ColorWrap, GlitchBands, GlitchDisplace, GlitchFlicker, GlitchMemories, Hologram, MotionDrift, StripDatamoshGlitch, TvLostSignal, VhsTracking
+- **globe**: Globe
+- **gloss**: NailPolish, Resurface
+- **glossy**: HoneyDrip, Simmer
+- **glow**: BlackLight, BloomDissolve, Filament, GlowDissolve, LedWall, LensFlare, LightRays, LightStreaks, LightWipe, Luminol, PlasmaDissolve, Refraction
+- **golden-ratio**: GoldenSpiral
+- **gradient-map**: DuotoneFade
+- **grain**: DarkAdapt, Denoise, DiffuseDissolve, Photocopy
+- **graphic**: Buffering, Deinterleave, DiscCascade, Headlong, MoireWipe, Primitives, Rebound, Reflow, SpiralLines, Streamgraph, Swell, Treemap, TruchetWipe, Venn, XorWipe
+- **gravity**: BrickCollapse, Craze, DamBreak, Flutter, HoneyDrip, Perforate, PinchLift, Snap, Snowflake, Unstack, WaterfallWipe, Wrench
+- **grayscale**: FadeGrayscale
+- **grid**: BlockCover, BlockSlide, BoxClose, Bullseyes, Captcha, Chessboard, ComicPanels, EmptySlot, FullHouse, Gliders, GridFlip, HingedSquares, LayoutGrid, LedWall, Linkup, LissajousTiles, Minesweeper, Multitude, PuzzleCube, QuadtreeBlocks, RandomSquares, Rebound, SlidingGrid, SnakeBlockWipe, SpiralBlockWipe, SplitFlap, SquaresWipe, TileConveyor, TileShuffle, Toggles, Treemap, TripleMatch, WaterfallWipe, XorSquares
+- **grow**: IceFerns
+- **growth**: Lichen, Physarum
+- **halftone**: ScreenPrintWipe
+- **hand**: HandPrints
+- **handwriting**: Sparkler
+- **heart**: HeartWipe
+- **heat**: Filament, HandPrints, HeatHaze
+- **hexagon**: ForceField, Hexagonalize, Honeycomb, HoneycombFill
+- **highlighter**: Highlighter
+- **hills**: TonalHills
+- **hole**: Gape
+- **hologram**: Hologram
+- **honey**: HoneycombFill
+- **hop**: Undercover
+- **horizontal**: BandWipe, BowTieHorizontal, Comb, CrossWarp, Curtains, Fold, HorizontalHold, LeftRight, PaperTear, SimpleFlip, SlideAwayRight, SplitSlideInHorizontal, SplitSlideInOutHorizontal, SplitSlideOutHorizontal, StickySplit, Wind, ZoomWipeLeft, ZoomWipeRight
+- **hue**: HsvFade, HueDepth
+- **hump**: Inchworm
+- **hyperbolic**: HyperbolicMosaic
+- **ice**: FrostWipe, IceFerns, Resurface
+- **image-driven**: Dunk, HueDepth
+- **impact**: CameraShake, ForceField, ImpactFrames, Pound
+- **inflate**: FoilBalloon
+- **ink**: FoldedInk, Highlighter, ImpactFrames, InkBleed, MarblingDissolve, ScreenPrintWipe, ThreeInks
+- **interference**: MoireWipe
+- **interlace**: Deinterleave
+- **interleave**: BandWipe
+- **iridescent**: SoapFilm
+- **iris**: ApertureWipe, CircleIris, CircleOpen, DiamondWipe, IrisFold, KeyholeWipe, LensWipe, RectangleCover, RectangleIris, SpotlightWipe
+- **kaleidoscope**: Kaleidoscope, PowerKaleido
+- **keyhole**: KeyholeWipe
+- **keystone**: ProjectorThrow
+- **kite**: Kite
+- **knead**: Knead
+- **landscape**: TonalHills
+- **lantern**: SkyLanterns
+- **layers**: CloudBanks, PaperLayers, RoughToFine, SlitThread, Stratify, Streamgraph, TonalHills
+- **layout**: LayoutGrid, Treemap
+- **lens**: AccretionDisk, BokehDissolve, Fisheye, FlyEye, GravityLens, LensPush, LensWipe, Wormhole
+- **lichtenberg**: LichtenbergBurn
+- **light**: Anodize, Atom, BlackLight, BloomDissolve, BokehDissolve, CloudDive, DarkAdapt, Filament, FilmDissolve, GlintDissolve, GoldenHour, LensFlare, LightRays, LightStreaks, LightWipe, LightningFlash, Luminol, Nightfall, Overexposure, PrimaryLights, ProjectorThrow, ShadowPlay, SkyLanterns, SoapFilm, Spectrum, SpotlightWipe, StarTrails, Swell, WarpSpeed, WaterWindow
+- **light-leak**: FilmBurn
+- **lightning**: LightningRift
+- **line-art**: SpiralLines
+- **lines**: Crosshatch, Reflow, SlidingGrid, SpeedLines
+- **links**: Linkup
+- **liquid**: BeadUp, Bleach, Buffering, Champagne, Curdle, DamBreak, DropHop, Dunk, GooeyWipe, HoneyDrip, HoneycombFill, JetStreams, Ladle, LiquidFill, NailPolish, PointCharges, Quicksilver, ShoreWash, Simmer, SoapDrop, SoapFilm, Torsion, Undulate, Unstir, ViscousFingers
+- **loading**: ProgressiveLoad
+- **long-exposure**: StarTrails
+- **luma**: Bleach, CrossProcess, Filament, LumaWipe, LuminanceMelt, Stratify
+- **luminance**: Centrifuge, DuotoneFade, ToneBurst
+- **macro**: Pupil
+- **magazine**: LayoutGrid
+- **magnetic**: FieldReversal
+- **magnify**: LensWipe
+- **marbling**: Ladle, Unstir
+- **marker**: Highlighter
+- **mask**: LumaWipe
+- **masses**: Coalesce
+- **math**: CirclePacking, EuclidSquares, GoldenAngle, HyperbolicMosaic, SpiralLines, TwinDragons, XorSquares
+- **mechanical**: Crankshaft, HerringboneFold, QuadTurn, TileRings
+- **melt**: DoomMelt, LuminanceMelt, MeltedCrayons
+- **metal**: Anodize, Quicksilver, ShutterWipe
+- **mirror**: Quicksilver
+- **mobius**: SourceSink
+- **moire**: MoireWipe
+- **monochrome**: Grisaille
+- **morph**: Alike, Morph, Recast
+- **mosaic**: CardStunt, FiveTriangles, GoldenAngle, HyperbolicMosaic, MicroBrickCascade, Mosaic, Multitude, RoughToFine
+- **motion**: LissajousTiles
+- **motion-blur**: CameraShake, CylinderRoll, FilmStrip, LensPush, LightStreaks, RingSpin, SlotReels, SpectralTrails, StarTrails, TangentMotionBlur, WarpSpeed, WhipPan, WhipSpin, WhipTilt
+- **motion-design**: Primitives
+- **motion-graphics**: CircleBurst, ColorPanelWipe, CornerPin, QuadtreeBlocks
+- **multiple-exposure**: StrobeToss
+- **music**: EqualizerWipe
+- **nature**: ButterflyFlight, Lichen, Physarum
+- **needles**: FieldReversal
+- **neon**: BlackLight
+- **nested**: Whirl
+- **night**: Chrysanthemum, DarkAdapt, Nightfall, SkyLanterns
+- **noise**: BurnThrough, Crosshatch, Curdle, Denoise, DiffuseDissolve, HeatHaze, InkBleed, LuminanceMelt, NoiseDissolve, PerlinDissolve, SmokeDissolve, StaticFade, StaticWipe, TvStatic, Vaporize, VhsTracking, Wind
+- **object**: Kite, Umbrella
+- **ocean**: WaveWipe
+- **open**: Umbrella
+- **optical**: Quicksilver, Spectrum, WaterWindow
+- **organic**: Alike, BeadUp, BillowWipe, Bleach, Blossom, BrushWipe, Coalesce, ColorFields, Condensation, CryoJets, Curdle, DropHop, Dunk, FlowDissolve, FoldedInk, FurShake, GooeyWipe, Grisaille, HandPrints, HeatHaze, HoneyDrip, HoneycombFill, Inchworm, InkBleed, Ladle, Lichen, LichtenbergBurn, MarblingDissolve, MeltedCrayons, OutlineFill, Physarum, PlasmaDissolve, Pound, Pupil, Recast, SandDrift, SandThrough, Shoal, SkiTracks, SmokeDissolve, Soak, SplatterWipe, StickySplit, Swim, TigerEye, Vaporize, ViscousFingers, WatercolorDissolve
+- **origami**: HerringboneFold, PaperPlane
+- **overlap**: XorWipe
+- **overprint**: ThreeInks
+- **page**: BookFlip, InvertedPageCurl
+- **paint**: BrushWipe, MarblingDissolve, NailPolish, OutlineFill, PaintBucket, PaintDissolve, SplatterWipe, Unstir, WatercolorDissolve
+- **painting**: Grisaille, SlidingGrid
+- **palette**: Braid, CloudBanks, Coalesce, FoldedInk, Linkup, SlidingGrid, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, TonalHills
+- **panels**: ColorPanelWipe, ComicPanels, LayoutGrid, PosterPaste, SlidingGrid
+- **paper**: Clothesline, Crumple, Flutter, HerringboneFold, IrisFold, OutlineTear, PaperFold, PaperLayers, PaperPlane, Perforate, PosterPaste, Reflow, SlitStretch, SlitThread, Snowflake, Soak, StopMotion, Unbox, WatercolorDissolve
+- **parallax**: CloudBanks, HueDepth, ParallaxPush, TonalHills
+- **particles**: Cymatics, Disintegrate, SandDrift
+- **party**: Tinsel
+- **paths**: TruchetWipe
+- **pattern**: Ascii, Bullseyes, Chessboard, Crosshatch, Cymatics, DitherDissolve, Halftone, MarblingDissolve, MoireWipe, PolkaDotsCurtain, SlitStretch, TruchetWipe
+- **pen**: BoxClose
+- **pencil**: SketchDissolve
+- **perception**: DarkAdapt
+- **perspective**: Clothesline, CornerPin, Gallery, InsideCube, Runway, Tumble
+- **petals**: Blossom
+- **photo**: PhotoDevelop, Snapshot
+- **photocopy**: Photocopy
+- **physical**: BrickCollapse, CorePunch, Craze, DamBreak, Gape, Snap, Soak, SoapDrop, ViscousFingers
+- **pieces**: OutlineCrumble
+- **pin**: CornerPin
+- **pinwheel**: FiveTriangles, Pinwheel
+- **pixel**: Gliders, MicroBrickCascade, ProgressiveLoad
+- **pixelate**: DitherDissolve, Hexagonalize, InterlaceWipe, Pixelize, QuadtreeBlocks
+- **plane**: PaperPlane
+- **planet**: JetStreams
+- **plasma**: PlasmaDissolve
+- **playful**: Bite, FullHouse, FurShake, Gliders, HandPrints, Kite, TripleMatch, Umbrella, Undercover
+- **plus**: PlusWipe
+- **poetic**: SkyLanterns
+- **polar**: FlowerWipe
+- **pop**: PopIn, Primitives, ToneBurst
+- **poster**: Braid, DuotoneFade, Headlong, Linkup, PosterPaste, Slipstream, SunDisc, Supergraphic, ThreeInks, TidalBands, ToneBurst
+- **powder**: ColorPowder
+- **press**: Steamroll
+- **print**: DuotoneFade, Photocopy, ScreenPrintWipe
+- **prism**: Spectrum
+- **projection**: ProjectorThrow
+- **projector**: ProjectorThrow, SlideProjector
+- **psychedelic**: ColorWrap, CrazyParametricFun
+- **punch**: CorePunch, KickSnare
+- **push**: Cleave, Comb, Directional, DirectionalEased, DirectionalScaled, LayoutGrid, LensPush, ParallaxPush, SoapDrop
+- **puzzle**: Captcha, EmptySlot, FullHouse, QuadTurn, TileRings, TileShuffle, Toggles, TripleMatch
+- **quad**: CornerPin
+- **radial**: Blossom, ClockWipe, FilmLeader, GoldenSpiral, Honeycomb, ImpactFrames, LightRays, Pinwheel, RadialWipe, RingsWipe, SoapDrop, SpeedLines, SpiralWipe, Tunnel, ViscousFingers, WarpSpeed, WedgeWipe
+- **rain**: CodeRain, RainPuddle
+- **rainbow**: Anodize, SpectralTrails, Spectrum
+- **random**: CellDissolve
+- **rays**: BentRays, LightRays
+- **rearrange**: Recast
+- **recursive**: DiscCascade, Subdivide
+- **reflection**: Choppy, Cube, Doorway, FalseReflection, FoilBalloon, Gallery, Quicksilver, RainPuddle, Runway, Swap, WaterWindow
+- **refraction**: BeadUp, FacetedGlass, GlassRelief, IceFerns, ReededGlass, Refraction, WaterDrop, WaterWindow
+- **regions**: PaintBucket
+- **relief**: GlassRelief
+- **retro**: Anaglyph, Ascii, CrossProcess, DitherDissolve, DoomMelt, EqualizerWipe, FilmLeader, FilmStrip, Halftone, HorizontalHold, InterlaceWipe, LineFeed, LissajousTiles, PhotoDevelop, ProgressiveLoad, SlideProjector, StaticFade, StereoViewer, Supergraphic, TvLostSignal, TvRoll, TvStatic, TvTurnOff, VhsTracking
+- **reveal**: Atom, Buffering, Centrifuge, Champagne, Chrysanthemum, CircleBurst, CirclePacking, CodeRain, CryoJets, Cymatics, FullHouse, GooeyWipe, HandPrints, Highlighter, KeyholeWipe, Ladle, LensWipe, Lichen, LightningRift, LiquidFill, Luminol, Minesweeper, MoireWipe, OutlineFill, Physarum, ProjectorThrow, SandThrough, ShoreWash, SkiTracks, Somersault, Sparkler, SplatterWipe, SpotlightWipe, Tableau, TruchetWipe, Undercover, Vaporize, Venn, WaveWipe
+- **rgb**: PrimaryLights
+- **rhythm**: KickSnare, Knead, Subdivide, Unstack
+- **ribbons**: Braid
+- **rings**: Bullseyes, CorePunch, MoireWipe, RingSpin, RingsWipe, TileRings, Torsion
+- **ripple**: DropHop, ForceField, Ripple, WaterDrop
+- **ripples**: RainPuddle
+- **rise**: SkyLanterns
+- **roll**: CylinderRoll, Donut, HandPlane, Rolls, Sphere
+- **roller**: Steamroll
+- **rotate**: ApertureWipe, Atom, CardDeal, CardSwipe, Cube, DiscCascade, DominoFall, DreamyZoom, FallOver, FieldReversal, GalacticYear, GeometricCollage, HingedSquares, Honeycomb, InsideCube, Pinwheel, Prisms, Puzzle, PuzzleCube, QuadTurn, Revolve, RibbonTwist, RingSpin, Rolls, RotateScaleFade, RotateScaleVanish, Snapshot, SpectralTrails, StarTrails, Swirl, TangentMotionBlur, TileRings, Tumble, WhipSpin, WhipTilt, Whirl
+- **rotation**: FalseReflection, Vortex
+- **rubber**: Gape
+- **sand**: Cymatics, SandDrift
+- **scale**: PopIn, Snapshot
+- **scanlines**: GlitchFlicker, Hologram, HorizontalHold, InterlaceWipe, TvLostSignal, TvRoll, VhsTracking
+- **scatter**: DiffuseDissolve
+- **sci-fi**: Hologram
+- **scroll**: LineFeed
+- **sepia**: Grisaille
+- **sequins**: SequinStroke
+- **shadow**: Blossom, Bottleneck, Bounce, ButterflyFlight, CardDeal, Cleave, CoinSettle, CorePunch, Crumple, CurvedWipe, Drape, Flutter, Funnel, GoldenHour, HerringboneFold, Inchworm, IrisFold, Knead, OutlineTear, PaperFold, PaperLayers, PaperTear, PinchLift, PopIn, PosterPaste, Puzzle, ShadowPlay, Shred, SlashSplit, SlitStretch, Snapshot, SpinningTop, StopMotion, Stratify, Swim, Tableau, TileShuffle, Unbox, WaterfallWipe, Whittle, Wrench
+- **shake**: CameraShake, FurShake
+- **shape**: ApertureWipe, ArrowWipe, Atom, BowTie, BowTieHorizontal, CircleIris, DiamondWipe, EyeBlink, FlowerWipe, HeartWipe, InsetWipe, IrisFold, KeyholeWipe, LeafWipe, PlusWipe, RectangleCover, SawtoothWipe, Snowflake, Sphere, SpiralWipe, StarWipe, Venn
+- **shapes**: Alike, GeometricCollage, Primitives
+- **shards**: Reassemble
+- **shatter**: Shatter, Vortex
+- **shear**: HorizontalHold
+- **shield**: ForceField
+- **shimmer**: HeatHaze
+- **shine**: TigerEye
+- **shrink**: Crumple
+- **shuffle**: QuadTurn, TileShuffle
+- **shutter**: ShutterWipe
+- **silhouette**: Headlong, ShadowPlay
+- **sketch**: Blueprint, SketchDissolve
+- **sky**: CloudDive, StarTrails
+- **slanted**: ColorPanelWipe
+- **slice**: Whittle
+- **slices**: Shred, WindowSlices
+- **slide**: Accordion, BlockSlide, Bounce, CardSwipe, Clothesline, Comb, Directional, DirectionalEased, DirectionalScaled, EchoSlide, EmptySlot, Fold, Funnel, Gallery, LayoutGrid, LeftRight, LensPush, SlashSplit, SlideAwayRight, SlideProjector, Slides, SplitSlideInHorizontal, SplitSlideInOutHorizontal, SplitSlideInOutVertical, SplitSlideInVertical, SplitSlideOutHorizontal, SplitSlideOutVertical, StopMotion, StretchSlide, TangentMotionBlur, TileConveyor, TileShuffle, TopBottom, WhipPan, Whittle
+- **slit**: SlitThread
+- **smear**: PixelStretch
+- **smoke**: CryoJets, SmokeDissolve, Vaporize
+- **snap**: CornerPin
+- **snow**: SkiTracks
+- **soap**: SoapFilm
+- **space**: AccretionDisk, GalacticYear, GravityLens, Merger, WarpSpeed, Wormhole
+- **spark**: LightningRift
+- **sparkle**: GlintDissolve, GlitterDissolve, SequinStroke, Tinsel
+- **sparkler**: Sparkler
+- **sparks**: Chrysanthemum, Sparkler
+- **sphere**: Globe, Sphere
+- **spin**: Centrifuge, CoinSettle, Globe, RotateScaleVanish, SlotReels, SpinningTop, WhipSpin
+- **spiral**: GalacticYear, GoldenAngle, GoldenSpiral, Merger, Resurface, Somersault, SpiralBlockWipe, SpiralLines, Vortex, Whirl
+- **splash**: SplatterWipe
+- **split**: Anaglyph, Cleave, Curtains, Deinterleave, HorizontalClose, HorizontalOpen, OutlineTear, PaperTear, SlashSplit, SplitSlideInHorizontal, SplitSlideInOutHorizontal, SplitSlideInOutVertical, SplitSlideInVertical, SplitSlideOutHorizontal, SplitSlideOutVertical, StickySplit, Stratify, Subdivide, Tableau, Treemap, VerticalClose, VerticalOpen
+- **sport**: SkiTracks
+- **spotlight**: PrimaryLights, SpotlightWipe
+- **spray**: Champagne, Luminol
+- **squares**: BlockCover, BoxClose, Bullseyes, Chessboard, EuclidSquares, MicroBrickCascade, Primitives, RandomSquares, RoughToFine, Somersault, SquaresWipe, Whirl, XorSquares
+- **squash**: StretchSlide
+- **squeegee**: ScreenPrintWipe
+- **squeeze**: Bottleneck, Squeeze, Streamgraph, Treemap
+- **stack**: CardSwipe, Knead, Unstack, WaterfallWipe
+- **stadium**: CardStunt
+- **stage**: BlackLight, CryoJets, ShadowPlay, SpotlightWipe
+- **star**: BentRays, StarWipe
+- **static**: StaticFade, StaticWipe, TvStatic
+- **stereo**: Anaglyph
+- **sticky**: StickySplit
+- **stone**: TigerEye
+- **stop-motion**: StopMotion
+- **strands**: Tinsel
+- **streak**: LensFlare
+- **streaks**: Centrifuge, PixelStretch
+- **stretch**: Craze, Gape, Knead, Pound, SlitStretch, StickySplit, StretchSlide
+- **stripes**: Accordion, BandWipe, Comb, Crankshaft, Deinterleave, DominoFall, Knead, Prisms, ReededGlass, Reflow, Shred, Slipstream, SlotReels, Supergraphic, TidalBands, WindowBlinds, WindowSlices
+- **strips**: Craze
+- **strobe**: EchoSlide, LightningFlash, StrobeToss
+- **stroke**: Highlighter, SequinStroke
+- **structure**: PaintBucket
+- **stylized**: ImpactFrames, PaperLayers, SpeedLines, SpiralLines
+- **sun**: GoldenHour, SunDisc
+- **sunflower**: GoldenAngle
+- **sunset**: GoldenHour
+- **surface-tension**: BeadUp, SoapDrop
+- **surreal**: FalseReflection, Pupil
+- **swap**: Swap, TileShuffle
+- **sway**: Flutter
+- **swim**: Swim
+- **swing**: Clothesline
+- **swipe**: CardSwipe
+- **swirl**: BillowWipe, FlowDissolve, JetStreams, Revolve, SoapFilm, Swirl, Unstir, Whirlwind
+- **symmetry**: Cymatics, FoldedInk
+- **tape**: VhsTracking
+- **tear**: OutlineTear, Perforate, Pound, Soak
+- **terminal**: LineFeed
+- **text**: Ascii, CodeRain, LineFeed, Reflow
+- **textile**: JacquardWeave
+- **texture**: DiffuseDissolve, FieldReversal, PaintDissolve, SandThrough, TigerEye
+- **thread**: SlitThread
+- **threads**: JacquardWeave
+- **through**: SlitThread
+- **tiles**: Captcha, CardDeal, EmptySlot, GlitterDissolve, GridFlip, HingedSquares, Honeycomb, LissajousTiles, Mosaic, Puzzle, QuadTurn, Shoal, TileBlast, TileConveyor, TileRings, TileShuffle, TilesWave, Toggles, TriangleFlip, TripleMatch, TruchetWipe, Vortex, Wrench
+- **tiling**: HyperbolicMosaic
+- **tinsel**: Tinsel
+- **tone**: Coalesce
+- **toner**: Photocopy
+- **tones**: Undulate
+- **torus**: Donut
+- **toss**: StrobeToss
+- **touch**: HandPrints
+- **trails**: StarTrails
+- **travel**: Wormhole
+- **triangles**: FiveTriangles, Primitives, TriangleFlip
+- **truchet**: TruchetWipe
+- **twist**: Tinsel, Torsion, Wrench
+- **typing**: LineFeed
+- **ultraviolet**: BlackLight
+- **umbrella**: Umbrella
+- **unfold**: Unbox
+- **vertical**: Bottleneck, Bounce, CurtainRise, CylinderRoll, Drape, EqualizerWipe, FallOver, FilmStrip, Funnel, HoneyDrip, InterlaceWipe, MeltedCrayons, OutlineTear, Shred, SlideProjector, SplitSlideInOutVertical, SplitSlideInVertical, SplitSlideOutVertical, Squeeze, StaticWipe, Stratify, TopBottom, TvRoll, TvTurnOff, WhipTilt
+- **vignette**: Faint
+- **voronoi**: CellDissolve, FacetedGlass
+- **vortex**: Whirlwind
+- **wall**: BrickCollapse, MicroBrickCascade
+- **warm**: GoldenHour
+- **warp**: ColorFields, CrossWarp, DirectionalWarp, PointCharges, SourceSink, Tunnel
+- **water**: BeadUp, Choppy, Condensation, DamBreak, FalseReflection, LiquidFill, RainPuddle, Resurface, Shoal, ShoreWash, Soak, WaterDrop, WaterWindow, WaveWipe
+- **watercolor**: WatercolorDissolve
+- **wave**: BillowWipe, ButterflyWaveScrawler, CardStunt, Dreamy, LedWall, LiquidFill, Ripple, Swim, TilesWave, Torsion, TriangleFlip, Undulate, WaveWipe
+- **waves**: Choppy, Merger, Streamgraph, TidalBands, TigerEye
+- **wax**: MeltedCrayons
+- **weather**: LightningFlash, RainPuddle
+- **weave**: JacquardWeave
+- **wedge**: Cleave, WedgeWipe
+- **wick**: Dunk
+- **wind**: Disintegrate, JetStreams, SandDrift, Whirlwind
+- **wipe**: ApertureWipe, ArrowWipe, BandWipe, BillowWipe, BowTie, BowTieHorizontal, BrushWipe, CircleOpen, ClockWipe, ColorPanelWipe, CurvedWipe, DiamondWipe, DirectionalWarp, DirectionalWipe, EqualizerWipe, FlameWipe, FlowDissolve, FlowerWipe, GoldenSpiral, HandPlane, HeartWipe, HorizontalClose, HorizontalOpen, InsetWipe, InterlaceWipe, IrisFold, KeyholeWipe, LeafWipe, LightWipe, LumaWipe, NailPolish, Nightfall, ParallaxPush, PlasmaDissolve, PlusWipe, PosterPaste, RadialWipe, ReededGlass, Reflow, Resurface, RingsWipe, SawtoothWipe, ScreenPrintWipe, ShutterWipe, SnakeBlockWipe, SpiralBlockWipe, SpiralWipe, SquaresWipe, StarWipe, StaticWipe, TilesWave, UndulatingBurnOut, VerticalClose, VerticalOpen, WedgeWipe, Wind, WindowSlices, XorWipe, ZoomWipeLeft, ZoomWipeRight
+- **wobble**: CoinSettle
+- **wood**: HandPlane, SandThrough
+- **wormhole**: Wormhole
+- **wrap**: Globe, Sphere
+- **xor**: XorWipe
+- **zigzag**: BentRays, SawtoothWipe, SnakeBlockWipe
+- **zoom**: BlockSlide, ComicPanels, CrossWarp, CrossZoom, DirectionalScaled, DreamyZoom, Fisheye, Headlong, ImpactFrames, KickSnare, LeftRight, Mosaic, Multitude, PopIn, Pupil, RectangleIris, Revolve, RotateScaleFade, RotateScaleVanish, SimpleZoom, SimpleZoomOut, SpectralTrails, SpeedLines, StereoViewer, TopBottom, Tunnel, Undercover, WarpSpeed, Whirl, ZoomInCircles, ZoomInOut, ZoomWipeLeft, ZoomWipeRight
+
+## Transitions
+
+- `Accordion`: The outgoing image folds up like a pleated paper toward one side while the incoming one unfolds out of the other, both in 3D with lit and shadowed pleats (params: pleats int = 4; direction vec2 = vec2(-1.0, 0.0); shading float = 0.7; perspective float = 1.5; backColor vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `AccretionDisk`: A black hole opens in the outgoing picture and shears it into a glowing disk of its own colors; the camera swings down to the edge of the disk, whose far side is seen bent up over the dark shadow, with the incoming picture as the sky warped all around; the disk is swallowed, the hole evaporates and the sky straightens out (params: tilt float = 1.36; holeSize float = 0.085; glow float = 0.8; hole vec4 = vec4(0.0, 0.0, 0.0, 1.0) | preview 0.58 | gre, MIT)
+- `Alike`: Neighboring areas of the outgoing image with the same color flow together into ever larger rounded shapes; one after another the areas change to the incoming image's colors, part from their old neighbors and join new ones, until the shapes sharpen into the incoming image (params: size float = 0.14; likeness float = 45.0 | preview 0.48 | gre, MIT)
+- `Anaglyph`: The picture turns into a red and cyan 3D anaglyph whose two copies pull apart, more at the bottom of the frame; the cyan eye sees the incoming picture first while the red eye still holds the outgoing one, then the red eye catches up, the copies close together and color returns (params: depth float = 0.035 | gre, MIT)
+- `Anodize`: The outgoing picture is anodized like titanium: as the voltage climbs, interference colors run over it through bronze, purple, blue, gold, pink and green, its bright and dark parts a step apart so its shapes stay readable, and under the running colors it becomes the incoming picture, which loses the oxide and gets its own colors back (params: voltage float = 1.2; relief float = 0.6 | gre, MIT)
+- `ApertureWipe`: A camera aperture opens its turning blades to reveal the incoming image (params: blades int = 6; rotation float = 60.0; shadow float = 0.5 | gre, MIT)
+- `ArrowWipe`: A notched arrowhead window onto the incoming image flies in from the edge behind it (or appears at the center), then swells until it fills the frame (params: direction vec2 = vec2(1.0, 0.0); notch float = 0.4; width float = 80.0; count int = 1; origin bool = false; smoothness float = 0.004 | gre, MIT)
+- `Ascii`: The image turns into text-mode characters, denser where it is brighter, the characters scramble into those of the incoming image, then resolve back into it (params: cellSize float = 0.04; colored bool = true; ink vec4 = vec4(0.3, 1.0, 0.45, 1.0); background vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `Atom`: A nucleus of the incoming picture appears in the middle of the outgoing one and three glowing electrons race around it on crossed elliptical orbits, each laying a ribbon of the incoming picture with a bright rim; the atom turns and grows while its ribbons and nucleus swell until they fill the frame (params: laps float = 1.75; flatness float = 0.34; rim vec4 = vec4(1.0, 1.0, 1.0, 1.0); electron vec4 = vec4(0.85, 0.95, 1.0, 1.0) | gre, MIT)
+- `BadBytes`: Bytes of the compressed outgoing picture go bad one after another: everything after each bad byte slips sideways and takes a wrong color, until the incoming picture is decoded instead and recovers segment by segment (params: rows float = 30.0; tint float = 0.55 | preview 0.45 | gre, MIT)
+- `BandWipe`: Alternating bands wipe in from opposite sides together and interleave like fingers, while both images stay still (params: bands int = 8; vertical bool = false; smoothness float = 0.02; stagger float = 0.1 | gre, MIT)
+- `BeadUp`: The outgoing image is a thin film of liquid on glass that pulls itself apart like water on a waxed surface: dry holes open and grow with glossy rolled rims, meet in a web of ridges, the ridges break into round beads that magnify the picture, and the beads dry up over the incoming image (params: holes float = 2.5; rim float = 0.026; gloss float = 0.7 | gre, MIT)
+- `BentRays`: The outgoing image is drawn out into flat rays of its own colors that zigzag in and out from the center like a jagged star; the star turns and keeps growing, the colors of the incoming image open along every ray, and the zigzags straighten out into it (params: rays float = 12.0; turns float = 0.25 | preview 0.5 | gre, MIT)
+- `BillowWipe`: The incoming image flows over the outgoing one like one fluid sliding over another, its front rolling up into a row of curling spirals that wind the two images into each other, tighten as they sweep across the frame and drift sideways, then leave it (params: direction vec2 = vec2(0.0, -1.0); spacing float = 0.55; winding float = 9.0; drift float = 0.35 | gre, MIT)
+- `Bite`: The outgoing image is eaten like a cookie: bites are snapped out of its edges one after another, each deeper than the last and leaving a scalloped tooth-marked hole with a dark bitten rim, a jolt and falling crumbs, until a last big bite takes the rest and leaves the incoming image (params: bites int = 6; jolt float = 0.6; shading float = 0.6 | gre, MIT)
+- `BlackLight`: The house lights go out and ultraviolet comes on: the outgoing picture's whites glow lavender and its saturated colors turn neon with a soft halo over a deep violet dark; the incoming picture's most fluorescent parts light up first, the rest follows, then white light comes back on it (params: glow float = 1.0 | gre, MIT)
+- `Bleach`: Bleach is splashed on the outgoing image like on a dark T-shirt: two ragged stains spread from the splashes, running fast through the image's dark areas and slowly through its light ones, the dye lifting at their edges to a soft rusty orange, then to cream, and the incoming image comes up from the cream until the stains cover the frame (params: hold float = 0.8; rings float = 1.0; rust vec4 = vec4(0.96, 0.56, 0.3, 1.0); cream vec4 = vec4(1.0, 0.93, 0.8, 1.0) | gre, MIT)
+- `BlockCover`: Blocks of a solid color pop in at random over the outgoing image until they cover the frame, then pop out in another random order to show the incoming image (params: blocks int = 16; color vec4 = vec4(0.95, 0.32, 0.26, 1.0); pop float = 0.5; smoothness float = 0.03 | preview 0.2 | gre, MIT)
+- `BlockSlide`: The frame is cut into a grid of blocks that slide out one after another in a staggered cascade, some of them shrinking as they go, while the blocks of the incoming image slide in behind them to take their place (params: grid ivec2 = ivec2(5, 4); direction vec2 = vec2(1.0, 0.0); stagger float = 0.6; zoom float = 0.35; background vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `BloomDissolve`: The highlights of the outgoing image blow out into a soft, wide glow that floods the frame; under it the incoming image takes over, then the glow subsides back into its highlights while the image stays sharp (params: spread float = 0.25; threshold float = 0.6; intensity float = 1.5; tint vec3 = vec3(1.0, 0.9, 0.75) | gre, MIT)
+- `Blossom`: The outgoing picture is a closed bud: it parts into overlapping petals from its middle, and the petals curl back and open outward like a flower blooming, the outer whorl first and the inner one just after, onto the incoming picture (params: petals int = 4; curl float = 3.0; overlap float = 0.55; twist float = 0.3 | gre, MIT)
+- `Blueprint`: The outgoing picture turns into a blueprint, white outlines on deep blue drafting paper with a faint grid; its lines are erased patch by patch while the incoming picture's outlines are drafted in, then the incoming picture develops in full color out of its own plan (params: lineWidth float = 1.2; grid float = 0.35; paper vec4 = vec4(0.11, 0.28, 0.56, 1.0); ink vec4 = vec4(0.92, 0.96, 1.0, 1.0) | gre, MIT)
+- `BokehDissolve`: The image falls out of focus like a camera lens, its highlights swelling into large bright bokeh discs, and the incoming image sharpens back out of its own bokeh (params: radius float = 0.05; blades int = 0; threshold float = 0.7; intensity float = 1.0 | preview 0.5 | gre, MIT)
+- `BookFlip`: The right half of the outgoing image is a book page that turns over from right to left on the spine at the middle of the frame, curling near its free edge, its back bringing the left half of the incoming image (params: perspective float = 0.5; shading float = 0.6; curl float = 0.5 | preview 0.45 | hong, MIT)
+- `Bottleneck`: A narrow neck travels down the frame like a ring slipped along a sheet: the outgoing image is pinched into an hourglass and squeezed through it, shaded like a tube where it narrows, and the incoming image swells back to full width above the neck (params: depth float = 0.88; neck float = 0.2; background vec4 = vec4(0.09, 0.09, 0.11, 1.0) | gre, MIT)
+- `Bounce`: The outgoing image drops out of the frame with a few bounces, revealing the incoming one (params: shadow_colour vec4 = vec4(0.,0.,0.,.6); shadow_height float = 0.075; bounces float = 3.0 | Adrian Purser, MIT)
+- `BowTie`: Two triangles grow from the top and bottom edges into a bow tie that reveals the incoming image, with an adjustable shape, and can run in reverse (params: adjust float = 0.5; reverse bool = false | KMojek, MIT)
+- `BowTieHorizontal`: Two triangles grow from the left and right edges into a bow tie that reveals the incoming image (huynx, MIT)
+- `BoxClose`: Pen lines are drawn one after another between the dots of a grid over the picture; each time a square gets its fourth side it pops open on its part of the incoming picture, often two at once when one line closes both, until the grid is complete and the lines fade (params: boxes float = 5.0; thickness float = 0.012; pen vec4 = vec4(0.08, 0.08, 0.1, 1.0) | gre, MIT)
+- `Braid`: The outgoing image's tones draw out into four broad flat ribbons braided over and under each other, running across the frame; the incoming image's colors travel down them one ribbon at a time while the ground changes behind, then the braid loosens into the incoming image (params: thick float = 0.085; vivid float = 1.5 | preview 0.5 | gre, MIT)
+- `BrickCollapse`: Faint mortar joints turn the outgoing image into a brick wall: one brick of the bottom course is yanked out downward, the steep wedge of bricks it held drops through the hole, and the collapse spreads sideways course by course until the last bricks at the edges tumble out and the incoming image stands where the wall was (params: rows int = 7; origin float = 0.5; shading float = 0.6 | gre, MIT)
+- `BrushWipe`: A few broad brush strokes sweep across the frame in turn, back and forth, painting in the incoming image with streaky bristle edges and dry, ragged ends (params: strokes float = 4.0; angle float = -7.0; roughness float = 0.6; waviness float = 0.5 | gre, MIT)
+- `Buffering`: Five dots of the incoming picture pop up in a row and hop in a staggered wave like a loading indicator, stretching in the air and squashing on landing, then huddle together, melt into one gooey bar and swell into the full frame (params: gooeyness float = 0.08 | gre, MIT)
+- `Bullseyes`: The outgoing image turns into a patchwork of small and large squares where concentric circles, squares and diamonds in flat colors of both images keep pulsing outwards, one inside another, from the middle of the frame to its corners; the last pulse of each square opens onto the incoming image (params: count float = 4.0; split float = 0.45; spread float = 0.5 | gre, MIT)
+- `BurnThrough`: The outgoing image burns away in noisy, glowing patches (params: burnColor vec3 = vec3(1.0, 0.5, 0.0) | liubailin2020@gmail.com, MIT)
+- `ButterflyFlight`: The outgoing picture becomes a butterfly: its two halves round off into wings that start beating, folding toward the viewer on the center line, and the butterfly flutters away up and to the right, growing smaller as it bobs along, until it leaves the frame and its shadow fades off the incoming picture (params: beats float = 5.0 | gre, MIT)
+- `ButterflyWaveScrawler`: Wavy, color-separated ripples scramble the outgoing image into the incoming one (params: amplitude float = 1.0; waves float = 30.0; colorSeparation float = 0.3 | mandubian, MIT)
+- `CameraShake`: The camera jolts violently in random directions, with motion blur and color fringes along each jolt; the cut happens at the peak of the shake, which then settles on the incoming image (params: strength float = 0.5; jolts float = 12.0; blur float = 0.5; split float = 0.5 | preview 0.5 | gre, MIT)
+- `Captcha`: Gutters split the outgoing picture into an image-challenge grid; tile after tile is clicked in an overlapping cascade, shrinking inside its square under a check badge, then washing out and growing back as its part of the incoming picture, until the gutters close (params: tiles float = 3.0; span float = 0.35; gutter vec4 = vec4(1.0, 1.0, 1.0, 1.0); badge vec4 = vec4(0.1, 0.45, 0.91, 1.0) | gre, MIT)
+- `CardDeal`: The incoming image is dealt onto the frame like a hand of cards: tile after tile is flicked from below the frame, spinning through the air with a lifting shadow, and slides to a stop in its place until the picture is complete (params: grid ivec2 = ivec2(4, 3); deck vec2 = vec2(0.5, -0.4); spin float = 0.6; shadow float = 0.5 | gre, MIT)
+- `CardStunt`: The outgoing image turns into a stadium card-stunt, a mosaic of held-up colored cards over dark stands; a slightly sloppy crowd wave runs across and every card flips over to its color in the incoming image, then the cards melt back into the full incoming image (params: columns float = 40.0; sloppiness float = 0.5 | gre, MIT)
+- `CardSwipe`: The outgoing image is flicked off like the top card of a stack, swinging around a point below it as it flies out, while the incoming card behind it grows to fill the frame (params: direction vec2 = vec2(1.0, 0.25); rotation float = 0.5; depth float = 0.15; backColor vec4 = vec4(0.06, 0.06, 0.07, 1.0) | gre, MIT)
+- `CellDissolve`: Irregular cells, like cracked mud or soap foam, switch to the incoming image one by one, with an optional bright border glowing along the cracks between them (params: cells float = 8.0; smoothness float = 0.1; border float = 0.006; borderColor vec4 = vec4(1.0, 0.95, 0.8, 1.0); seed float = 0.0 | gre, MIT)
+- `Centrifuge`: The outgoing picture is spun like a sample in a centrifuge and separates by weight: its darkest parts let go first and are flung outward in curving spiral streaks, lighter and lighter parts follow, and the incoming picture shows where they left (params: separation float = 0.85; spin float = 0.3; twist float = 1.5 | gre, MIT)
+- `Champagne`: A frothy jet of champagne shoots up from the bottom middle of the frame, throwing droplets ahead of it; wherever the spray lands it splats into cream foam, the splats spread outward and merge, and as the jet flies off the foam fizzes away onto the incoming image (params: splashes float = 7.0; fizz float = 0.35; foam vec4 = vec4(1.0, 0.97, 0.88, 1.0); spray vec4 = vec4(1.0, 0.94, 0.78, 1.0) | gre, MIT)
+- `Chessboard`: A chessboard pattern of squares reveals the incoming image (params: grid_num float = 10.0 | lql, MIT)
+- `Choppy`: The outgoing picture turns out to be a reflection on open water: wind picks up and breaks it into long wavering slivers, every slope that tips over mirrors the incoming picture instead, and the water calms down on it (params: waves float = 1.0; size float = 1.0 | preview 0.45 | gre, MIT)
+- `Chrysanthemum`: Firework shells burst one after another over the outgoing picture, each into a sphere of colored sparks whose trails droop under gravity; every trail is a streak of the incoming picture that widens behind its spark until the bursts fill the frame with it (params: burstSize float = 1.0; droop float = 0.5 | gre, MIT)
+- `CircleBurst`: Discs of three solid colors burst out of a point one after another, each covering the last, then a hole bursts open from the same point in the last one to reveal the incoming image (params: center vec2 = vec2(0.5, 0.5); color1 vec4 = vec4(0.99, 0.79, 0.29, 1.0); color2 vec4 = vec4(0.95, 0.38, 0.33, 1.0); color3 vec4 = vec4(0.13, 0.15, 0.3, 1.0); stagger float = 0.3 | preview 0.6 | gre, MIT)
+- `CircleIris`: The outgoing image closes into a circle over a background color, then the incoming one opens from it (params: center vec2 = vec2(0.5, 0.5); backColor vec4 = vec4(0.1, 0.1, 0.1, 1.0) | preview 0.4 | Fernando Kuteken, MIT)
+- `CircleOpen`: A soft-edged circle opens from the center to reveal the incoming image (params: smoothness float = 0.3; opening bool = true | gre, MIT)
+- `CirclePacking`: Fine, slowly turning guide circles pack the outgoing picture into an Apollonian gasket; the biggest circles open first, each swelling from its own center into a bright-rimmed window on the incoming picture, then the next sizes follow, faster and faster down into the ever smaller gaps (params: depth float = 0.6; lineColor vec4 = vec4(1.0, 1.0, 1.0, 0.8) | gre, MIT)
+- `Cleave`: The incoming image is driven into the outgoing one like a wedge into a log: a crack runs ahead of its point, the two halves are shoved aside and bunch up against its sides, then fall apart out of the frame (params: direction vec2 = vec2(0.0, -1.0); opening float = 18.0; squash float = 0.6; shading float = 0.7 | gre, MIT)
+- `ClockWipe`: A wipe that sweeps around the center from a starting angle (params: startingAngle float = 90 | Fernando Kuteken, MIT)
+- `Clothesline`: The camera pulls back to show the outgoing image as a print hung by two clothespins on a line in front of a wall, the line is pulled sideways and carries it away while the incoming print slides in, both prints swinging and tilting like hanging paper, then the camera moves back in on the incoming print until it fills the frame (params: direction float = 1.0; sway float = 0.5; size float = 0.72; background vec4 = vec4(0.86, 0.84, 0.8, 1.0); lineColor vec4 = vec4(0.42, 0.34, 0.26, 1.0); pinColor vec4 = vec4(0.84, 0.68, 0.47, 1.0) | gre, MIT)
+- `CloudBanks`: The outgoing image's flat tones pile up into four banks of round clouds drifting past each other; puffs in the incoming image's colors well up inside each bank and swell until it has changed color, then the clouds melt into the incoming image (params: drift float = 1.0; vivid float = 1.5 | preview 0.45 | gre, MIT)
+- `CloudDive`: The camera dives down through a deck of clouds: sunlit billows with shadowed undersides drift in over the outgoing picture and rush past the lens layer after layer, a brief white-out inside the cloud, then the billows thin and part as the incoming picture opens out below them (params: density float = 0.85; shade vec4 = vec4(0.56, 0.62, 0.74, 1.0) | preview 0.2 | gre, MIT)
+- `Coalesce`: The outgoing image's dark and light areas run together into two large flat masses of its own colors, edged by a band of their middle tone; the masses travel across the frame, merge and part, carrying their colors along, until they settle where the incoming image is dark and light and its shapes come out of them (params: tightness float = 11.0 | preview 0.4 | gre, MIT)
+- `CodeRain`: The outgoing image darkens into a grid of flickering code characters tinted by its colors, then glowing streams of characters fall down the columns at their own speeds, each with a bright head and a fading tail, leaving the incoming image behind (params: cellSize float = 0.045; trail float = 0.5; tint float = 0.5; glow vec4 = vec4(0.2, 1.0, 0.4, 1.0) | gre, MIT)
+- `CoinSettle`: The incoming image settles onto the outgoing one like a spun coin coming to rest: it starts standing on its edge, then leans over while its lifted side whirls around faster and faster with a sweeping shadow, rocking on its corners in a quickening rattle, until it drops flat and still over the frame (params: whirls float = 4.5; twist float = 0.6; shading float = 0.7 | gre, MIT)
+- `ColorCoords`: A crossfade in which the colors of one image displace the other (haiyoucuv, MIT)
+- `ColorDistance`: Pixels switch to the incoming image in order of how close their colors are (params: power float = 5.0 | P-Seebauer, MIT)
+- `ColorFields`: Every part of the outgoing image is drawn toward one of fourteen drifting points, so the image stretches into large soft-cornered fields of flat color edged with the squeezed rest of the picture; field by field the colors turn to the incoming image's, then the fields let go and it spreads back (params: crispness float = 70.0; travel float = 0.2 | gre, MIT)
+- `ColorPanelWipe`: Solid color panels, slightly staggered, sweep across and cover the frame, then sweep off the far side and reveal the incoming image (params: direction vec2 = vec2(1.0, 0.0); panels int = 3; color1 vec4 = vec4(0.98, 0.76, 0.22, 1.0); color2 vec4 = vec4(0.93, 0.33, 0.36, 1.0); color3 vec4 = vec4(0.16, 0.2, 0.42, 1.0); stagger float = 0.35; skew float = 0.25 | preview 0.75 | gre, MIT)
+- `ColorPhase`: A crossfade in which each color channel changes at a different time (params: fromStep vec4 = vec4(0.0, 0.2, 0.4, 0.0); toStep vec4 = vec4(0.6, 0.8, 1.0, 1.0) | gre, MIT)
+- `ColorPowder`: Handfuls of bright colored powder are thrown across the outgoing image one after another; each grainy cloud puffs out and dyes the image, and as it thins and drifts off it leaves the incoming image underneath (params: density float = 0.85; cloudSize float = 1.0 | gre, MIT)
+- `ColorWrap`: Each color channel of the outgoing image is shifted and wraps around into psychedelic bands, while crossfading to the incoming image (params: r_strength float = 1.0; g_strength float = 1.0; b_strength float = 1.0 | Yoni Maltsman @friendlyspinach, MIT)
+- `Comb`: The frame is cut into interleaved strips that slide in opposite directions, each pushing the outgoing image out and the incoming one in (params: strips int = 10; vertical bool = false | gre, MIT)
+- `ComicPanels`: The frame splits into slanted comic-book panels with gutters and ink borders; one after another in reading order, each panel lifts off the page with a zoom kick and a drop shadow and punches over to the incoming image, then the gutters close up over the full incoming image (params: gutter float = 0.03; gutterColor vec4 = vec4(1.0, 1.0, 1.0, 1.0); borderColor vec4 = vec4(0.0, 0.0, 0.0, 1.0); seed float = 0.0 | gre, MIT)
+- `Condensation`: Warm breath fogs the cold glass in front of the picture: an uneven milky haze blooms out from the middle, water beads swell in it and act as tiny lenses holding sharp upside-down views, a few grow heavy and run down leaving clear trails, then the fog evaporates from the edges inward, the beads last, off the incoming picture (params: droplets float = 8.0; milk float = 0.7 | preview 0.6 | gre, MIT)
+- `CorePunch`: The outgoing image is a thick solid block: a round core is scored in its middle and punched straight back through it, showing the bore's shaded walls, and drops away behind; then a wider ring is punched out around the hole, then another, until the outer frame is punched back and falls, leaving the incoming image (params: thickness float = 0.35; shading float = 0.7 | gre, MIT)
+- `CornerPin`: The incoming image appears as a small card in the middle of the frame, then its corners are pinned out to the corners of the frame one after another, each snapping into place with a springy overshoot that skews the card in perspective, until it lies flat over the whole frame (params: start float = 0.2; overshoot float = 1.2; shadow float = 0.5 | gre, MIT)
+- `Crankshaft`: The picture is cut into upright slats hung on the throws of one crankshaft: as it turns, each slat circles up and back while the slat of the incoming picture on the opposite throw circles down and forward into its place, the turn rolling across the frame from left to right (params: slats float = 6.0; depth float = 0.5 | gre, MIT)
+- `Craze`: The outgoing image is a brittle coat on a sheet pulled from both sides: it stretches, a crack runs down its middle and gapes open, then cracks run down the middle of every piece in turn, each strip snapping back to its own width as the gaps widen onto the incoming image, until the strips lose their grip and drop out of the frame (params: levels int = 3; shadow float = 0.45 | gre, MIT)
+- `CrazyParametricFun`: The outgoing image is pulled along a parametric curve into a psychedelic swirl (params: a float = 4; b float = 1; amplitude float = 120; smoothness float = 0.1 | mandubian, MIT)
+- `CrossProcess`: The picture takes on a cross-processed look with punchy reds and yellows and lifted blue shadows while its three dye layers develop the incoming picture out of step, red from the highlights down, blue from the shadows up and green from the midtones, before the curves relax (params: strength float = 1.0 | gre, MIT)
+- `CrossWarp`: The outgoing image zooms in while the incoming one zooms out into place, sweeping from right to left (Eke Péter <peterekepeter@gmail.com>, MIT)
+- `CrossZoom`: A crossfade through a strong zoom blur (params: strength float = 0.4 | preview 0.5 | rectalogic, MIT)
+- `Crosshatch`: The incoming image appears through a crosshatch of lines spreading from the center (params: center vec2 = vec2(0.5); threshold float = 3.0; fadeEdge float = 0.1 | pthrasher, MIT)
+- `Crumple`: The outgoing image crumples into a creased paper ball, shaded along its folds, which is then tossed away to reveal the incoming image (params: creases int = 16; size float = 0.2; direction vec2 = vec2(1.0, 0.4); paper vec4 = vec4(0.96, 0.95, 0.91, 1.0); shadow vec4 = vec4(0.0, 0.0, 0.0, 0.45) | gre, MIT)
+- `CryoJets`: Nozzles along the bottom of the frame fire tall white jets of cold fog in a quick chase from the middle out to the sides; the plumes billow and merge, then lift off their nozzles and break up as they drift away, leaving the incoming picture behind (params: jets float = 5.0; chase float = 0.5; fogColor vec4 = vec4(0.97, 0.98, 1.0, 1.0); shadeColor vec4 = vec4(0.72, 0.8, 0.92, 1.0) | gre, MIT)
+- `Cube`: The two images are faces of a box that turns a quarter turn in perspective, the outgoing face darkening as it turns away, above a reflective floor (params: persp float = 0.7; unzoom float = 0.3; reflection float = 0.4; floating float = 3.0; shading float = 0.5 | preview 0.4 | gre, MIT)
+- `Curdle`: The outgoing picture curdles: it separates into soft lumps with pale, milky whey opening between them onto the incoming picture, and each lump's content squeezes in toward its own middle as the lumps shrink away, until only the incoming picture remains (params: size float = 4.0; whey vec4 = vec4(0.97, 0.95, 0.85, 0.35) | gre, MIT)
+- `CurtainRise`: The outgoing image rises like a theater festoon curtain: cords lift its hem into scalloped swags while the fabric gathers into shaded ruffles, and it is drawn up out of the frame over the incoming image (params: swags float = 3.0; sag float = 0.14; ruffles float = 14.0; shading float = 0.7 | gre, MIT)
+- `Curtains`: The outgoing image parts in the middle like stage curtains, gathering into shaded folds as it is pulled to the sides (params: folds float = 7.0; shading float = 0.7; bunch float = 0.12; sway float = 0.4 | gre, MIT)
+- `CurvedWipe`: The outgoing image is pulled away by its middle: the wipe edge bulges into a smooth curve that leads the way, then flattens as it reaches the far side (params: direction vec2 = vec2(0.0, 1.0); curvature float = 0.6; smoothness float = 0.02; shadow vec4 = vec4(0.0, 0.0, 0.0, 0.4) | gre, MIT)
+- `CylinderRoll`: The frame wraps around a drum that rolls up, the outgoing image turning away over its top in a motion blur and the incoming one coming around from below and unrolling flat (params: curvature float = 0.8; blur float = 0.5; shading float = 0.6; chroma float = 0.5; downward bool = false | preview 0.6 | gre, MIT)
+- `Cymatics`: The outgoing image is a layer of sand on a vibrating plate: it shivers, then runs together into the symmetric lines of a sound figure, uncovering the incoming image beneath as the plate, before the lines thin out and their grains hop off (params: modeX float = 3.0; modeY float = 5.0; lineWidth float = 0.45 | gre, MIT)
+- `DamBreak`: The outgoing image is a body of water held back by a dam on one side: the dam gives way, its top sinks toward the open side into a long rippling slope with a glossy, foaming surface that rushes out of the frame, stretching the picture along the flow, and the rest drains away, revealing the incoming image (params: gloss float = 0.6; foam float = 0.6; leftward bool = false | gre, MIT)
+- `DarkAdapt`: The lights go down and the eye switches to night vision: reds sink to black first while blues stay bright, color drains into a grainy blue-gray where the very center goes dim, the picture changes in the dark, and the incoming one regains its colors as day vision returns (params: darkness float = 0.9; grain float = 0.35 | gre, MIT)
+- `DefocusBlur`: A crossfade through an out-of-focus blur (params: blurSize float = 0.02 | Sergey Kosarevsky, MIT)
+- `Deinterleave`: The outgoing image comes apart like interlaced lines of data: its even rows slide up and its odd rows slide down into two half-height copies, each copy splits again into four, then eight; the copies flip over to the incoming image, whose rows interleave back into one picture (params: stages int = 3; gap vec4 = vec4(0.08, 0.08, 0.09, 1.0) | gre, MIT)
+- `Denoise`: Colored grain rises over the outgoing image while its detail melts into soft blobs, like the first steps of an image generator; then the sampler runs backward and the incoming image is generated out of the noise, broad colored masses first and fine detail last (params: steps float = 28.0; grain float = 150.0; strength float = 0.8 | preview 0.45 | gre, MIT)
+- `DiamondWipe`: A soft-edged diamond grows from the center to reveal the incoming image (params: center vec2 = vec2(0.5); smoothness float = 0.03 | gre, MIT)
+- `DiffuseDissolve`: The outgoing image diffuses into a shimmering, grainy haze, as if its pixels were scattered further and further from where they belong, and the incoming image condenses back out of the haze as they settle into place (params: radius float = 0.06; grainSize float = 0.004; shimmer float = 0.5 | preview 0.5 | gre, MIT)
+- `Directional`: The incoming image pushes the outgoing one out in a given direction (params: direction vec2 = vec2(0.0, 1.0) | Gaëtan Renaudeau, MIT)
+- `DirectionalEased`: Like Directional, with an eased movement (params: direction vec2 = vec2(0.0, 1.0) | Max Plotnikov, MIT)
+- `DirectionalScaled`: Like Directional, with both images scaled down while they slide (params: direction vec2 = vec2(0.0, 1.0); scale float = .7 | preview 0.5 | Thibaut Foussard, MIT)
+- `DirectionalWarp`: A diagonal wipe with a warped, smeared edge (params: smoothness float = 0.1; direction vec2 = vec2(-1.0, 1.0) | pschroen, MIT)
+- `DirectionalWipe`: A straight wipe in any direction, diagonal and soft-edged by default; a smoothness of 0 gives a hard edge (params: direction vec2 = vec2(1.0, -1.0); smoothness float = 0.5 | gre, MIT)
+- `DiscCascade`: A disc cut from the middle of the outgoing image makes a half turn, then the four discs inscribed in the quarters of the frame, then sixteen smaller ones; the smallest discs spin a full turn while the image changes to the incoming one, whose larger discs then turn back one size at a time until it is whole (params: levels int = 3; shadow float = 0.5 | gre, MIT)
+- `Disintegrate`: The outgoing image crumbles into fine dust from one side, its grains blown away by the wind and fading out, revealing the incoming image underneath (params: particleSize float = 0.008; direction vec2 = vec2(1.0, -0.15); spread float = 0.75 | gre, MIT)
+- `DisplacementMap`: A crossfade in which a displacement map (an extra grayscale texture) warps both images (params: strength float = 0.5 | needs texture: displacementMap | Travis Fischer, MIT)
+- `DitherDissolve`: The incoming image appears through a regular 8x8 ordered dither pattern, like a retro computer screen (params: dotSize float = 0.02 | gre, MIT)
+- `DominoFall`: The outgoing image is cut into standing slats that topple backward like dominoes in a chain reaction across the frame, each one leaning onto the next and knocking it over, until they all lie flat and reveal the incoming image (params: count int = 12; reverse bool = false; knock float = 0.2; lean float = 0.8; perspective float = 0.8; shading float = 0.6 | gre, MIT)
+- `Donut`: The outgoing image curls back into a tube along its longer side, then the tube bends round until its two ends meet in a ring, which rolls away out of the frame like a wheel, uncovering the incoming image (gre, MIT)
+- `DoomMelt`: The outgoing image melts down in uneven columns, like the Doom screen wipe (params: bars int = 30; amplitude float = 2; noise float = 0.1; frequency float = 0.5; dripScale float = 0.5 | preview 0.15 | Zeh Fernando, MIT)
+- `Doorway`: The outgoing image opens like double doors swinging toward the viewer, as the incoming one comes forward from the dark room behind, with a floor reflection (params: reflection float = 0.4; perspective float = 0.4; depth float = 3 | preview 0.5 | gre, MIT)
+- `Drape`: The outgoing image hangs like a sheet of fabric that is let go at the top: it collapses into soft, uneven folds that hide one another as the cloth bunches up and slides down out of the frame, revealing the incoming image behind it (params: folds float = 6.0; depth float = 0.7; sway float = 0.4; shadow float = 0.5 | gre, MIT)
+- `Dreamy`: A crossfade with a gentle wavy distortion (mikolalysenko, MIT)
+- `DreamyZoom`: Zooms and rotates into a bright flash, then out to the incoming image (params: rotation float = 6; scale float = 1.2 | preview 0.2 | Zeh Fernando, MIT)
+- `DropHop`: The outgoing picture beads up into a glossy drop resting on a pool of the incoming picture; it drains into the pool with a ring of ripples but leaves a smaller drop that hops up and lands a little further on, again and again, until the last drop melts into the pool (params: steps float = 4.0; gloss float = 0.8 | gre, MIT)
+- `Dunk`: The outgoing picture is dunked like a biscuit into coffee: the coffee wicks up from the bottom edge, racing through its light areas and creeping around its dark shapes behind a brown tide line, and the soaked part shows the incoming picture stained brown, clearing as it settles (params: hold float = 0.8; stain float = 0.85; coffee vec4 = vec4(0.45, 0.27, 0.13, 1.0) | gre, MIT)
+- `DuotoneFade`: The outgoing image is printed in two inks, shadows first, as a bold high-contrast duotone; the incoming image is printed over it in the same two inks, its dark tones landing before its highlights, then its own colors come back, highlights first (params: shadowInk vec4 = vec4(0.11, 0.09, 0.46, 1.0); highlightInk vec4 = vec4(1.0, 0.45, 0.62, 1.0); contrast float = 0.6; grain float = 0.4 | preview 0.5 | gre, MIT)
+- `EchoSlide`: The outgoing image slides away leaving a trail of discrete fading copies of itself, a stroboscopic echo, and the incoming image's echoes converge into place (params: direction vec2 = vec2(1.0, 0.0); echoes int = 4; trail float = 0.25; decay float = 0.5 | gre, MIT)
+- `EdgeGlow`: Both images fade through black with their edges glowing (params: edge_thickness float = 0.001; edge_brightness float = 8.0 | Woohyun Kim, MIT)
+- `EmptySlot`: The picture becomes a sliding tile puzzle: one tile is lifted out, the empty slot wanders through the grid as each neighbouring tile slides into it and turns over to show its part of the incoming picture, then the missing tile drops back in (params: groove float = 0.012; tray vec4 = vec4(0.12, 0.12, 0.12, 1.0) | gre, MIT)
+- `EqualizerWipe`: The incoming image rises from the bottom of the frame in vertical bars that bounce up and down like an audio equalizer, lit in segments and each topped by a floating peak cap that falls back slowly, their average level climbing until they fill the frame (params: bars int = 16; bounce float = 0.3; segments int = 24; capColor vec4 = vec4(1.0, 1.0, 1.0, 1.0) | gre, MIT)
+- `EuclidSquares`: The outgoing image settles into a wall of flat squares, each rectangle filled with the largest squares that fit and the rest with smaller and smaller ones; as the corners glide, rows of tiny squares swell out of nothing, squares of the incoming image's colors open inside them, the smallest first, and they clear up into it (params: glide float = 1.0; vividness float = 0.6 | preview 0.6 | gre, MIT)
+- `EyeBlink`: Curved eyelids close from the top and bottom over the outgoing image, which blurs and dims, then open on the incoming image as it comes back into focus, as if the viewer blinked (params: blur float = 0.5; softness float = 0.12; blinks int = 1; color vec4 = vec4(0.03, 0.02, 0.02, 1.0) | gre, MIT)
+- `FacetedGlass`: The frame is seen through a pane of irregular cut-glass facets, each one showing its own shifted, zoomed and tilted view of the image, with bright beveled edges and thin dark seams; the facets turn to the incoming image one by one, then the glass flattens out and clears (params: facets float = 5.0; refraction float = 0.1; bevel float = 0.6; highlight vec4 = vec4(1.0, 0.98, 0.92, 1.0); seed float = 0.0 | gre, MIT)
+- `Fade`: A linear crossfade between the two images (gre, MIT)
+- `FadeColor`: A fade through a solid color, black by default (params: color vec4 = vec4(0.0, 0.0, 0.0, 1.0); colorPhase float = 0.4 ; // if 0.0, there is no black phase, if 0.9, the black phase is very important | gre, MIT)
+- `FadeGrayscale`: A crossfade through grayscale (params: intensity float = 0.3; // if 0.0, the image directly turn grayscale, if 0.9, the grayscale transition phase is very important | gre, MIT)
+- `Faint`: The viewer faints: the outgoing image splits into two swaying copies of itself and blurs while the edges of the view darken and close in, in two heartbeat throbs, down to a last pinpoint of light; the incoming image comes back blurred and doubled through a narrow tunnel, which widens again in throbs as the two copies drift together and lock (params: separation float = 0.07; blur float = 0.6; color vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `FallOver`: The outgoing image falls over backward, hinged on its bottom edge, revealing the incoming one behind it (params: perspective float = 0.8; shading float = 0.7 | gre, MIT)
+- `FalseReflection`: The lower half of the outgoing picture turns to rippling water that reflects the incoming one instead; the whole world then turns upside down around the waterline, the reflection becomes real and the old picture is left shimmering in the water, until the water clears and goes still (params: ripples float = 0.5; tint float = 0.6; clockwise bool = false | gre, MIT)
+- `FieldReversal`: The outgoing picture combs itself into thousands of small colored needles lined up on the field between two magnetic poles; the poles wheel round half a turn, every needle swings with the field and rolls over to the incoming picture's color as it reverses, and the needles sharpen back into the incoming picture (params: needles float = 34.0; stretch float = 1.6; relief float = 0.7 | gre, MIT)
+- `Filament`: The outgoing picture cools down like a glowing filament, its dark parts going out first and its highlights fading last through white, yellow, orange and red, while the incoming picture heats up the opposite way, brightest parts first as red-hot lines, until it reaches its true colors (gre, MIT)
+- `FilmBurn`: Glowing film-burn light leaks wash over the image and reveal the incoming one (params: Seed float = 2.31 | preview 0.5 | Anastasia Dunbar, MIT)
+- `FilmDissolve`: A cross-dissolve blended in linear light, as light adds up on film: the frame keeps its brightness all the way through and the highlights of each image shine through the other (params: overlap float = 0.25; smoothness float = 0.5 | gre, MIT)
+- `FilmLeader`: A clock hand sweeps the outgoing image away to reveal a scratched film countdown, with crosshair rings and big numbers counting down, each sweep wiping in the next one, and the last sweep reveals the incoming image in its wake (params: count int = 3; wear float = 0.5; leaderColor vec4 = vec4(0.80, 0.78, 0.74, 1.0); inkColor vec4 = vec4(0.07, 0.07, 0.07, 1.0) | preview 0.15 | gre, MIT)
+- `FilmStrip`: The picture slips like film in a projector gate: it shrinks to show the sprocket holes, the strip runs down with motion blur and a slight weave, then the incoming frame lands in place (params: frames int = 2; shrink float = 0.2; blur float = 0.5; weave float = 0.5; filmColor vec4 = vec4(0.06, 0.05, 0.05, 1.0); holeColor vec4 = vec4(0.96, 0.93, 0.85, 1.0) | preview 0.6 | gre, MIT)
+- `Fisheye`: The outgoing image bulges toward the viewer through a strong fisheye lens, then the incoming one flattens back into place (params: strength float = 0.8 | preview 0.5 | gre, MIT)
+- `FiveTriangles`: The outgoing image breaks into tiny triangles; in each group of five the middle one grows over the other four, then five of those become one, and so on at ever new angles, up to a few huge flat triangles; they take the incoming image's colors and each rolls open into five smaller ones until they are the incoming image (gre, MIT)
+- `FlameWipe`: A wall of flames sweeps across the frame, scorching the outgoing image ahead of it and leaving the incoming image under a fading warm glow (params: direction vec2 = vec2(0.0, 1.0); height float = 0.4; scorch float = 0.7; glow float = 0.6; color vec3 = vec3(1.0, 0.4, 0.08) | gre, MIT)
+- `FlashFade`: A crossfade that brightens toward a color in the middle (gre, MIT)
+- `FlowDissolve`: Both images ride one current full of eddies: a sharp front sweeps across it and is wound into curls by every eddy it crosses, the outgoing image carried downstream ahead of it while the incoming one pours in behind, until the incoming image settles sharp (params: direction vec2 = vec2(1.0, 0.0); travel float = 0.4; swirl float = 1.0; seed float = 0.0 | gre, MIT)
+- `FlowerWipe`: A flower shape with several petals grows to reveal the incoming image (params: segments int = 5 | Fernando Kuteken, MIT)
+- `Flutter`: The outgoing image is let go and falls like a sheet of paper: it tips back and sinks while gliding from side to side, its leading edge dipping and rising at the end of each swing, until it drops out of the bottom of the frame, casting a shadow on the incoming image (params: swings float = 1.5; sway float = 0.3; shading float = 0.7 | gre, MIT)
+- `FlyEye`: The image breaks into a fly's-eye grid of lenses with color separation (params: size float = 0.04; zoom float = 50.0; colorSeparation float = 0.3 | gre, MIT)
+- `FoilBalloon`: The outgoing picture is blown up into a shiny foil balloon, its welded seams drawing in and puckering, its skin catching bright reflections; it floats off, tumbles over in the air, and its back is the incoming picture, which lets the air out and flattens into the frame (params: puff float = 0.34; shine float = 0.85; tumble float = 0.6; sky vec4 = vec4(0.56, 0.74, 0.88, 1.0) | preview 0.42 | gre, MIT)
+- `Fold`: The incoming image unfolds from the left while the outgoing one folds away to the right (nwoeanhinnogaehr, MIT)
+- `FoldedInk`: Ink by ink, the outgoing image's tones fold over the middle of the frame into a symmetrical blot of its own colors on a pale ground; the blot changes into the incoming image's, which unfolds ink by ink, and its colors seep back slowly, light tones first (params: margin float = 0.7; vivid float = 1.5 | preview 0.45 | gre, MIT)
+- `ForceField`: The outgoing image sits behind a hexagonal energy shield that takes four shots in a row: each hit flares, a wave of lit hexagons ripples out from it and bends the picture like a lens, and every hexagon the wave passes turns into the incoming image from its center (params: size float = 9.0; glow float = 1.0; shieldColor vec4 = vec4(0.35, 0.85, 1.0, 1.0) | gre, MIT)
+- `FrostWipe`: Ice crystals grow in from the edges of the frame with feathery, branching fronts, frosting the outgoing image white and blurry until it is covered, then thaw back out to the edges on the incoming image (params: spread float = 0.5; scale float = 5.0; blur float = 0.5; color vec4 = vec4(0.86, 0.93, 1.0, 1.0) | gre, MIT)
+- `FullHouse`: A number-puzzle grid of nine by nine cells in heavier three by three boxes appears over the grayed outgoing picture; its cells fill in with the incoming picture one by one, box after box, and each row, column or box that is complete flashes with a sweep of light, until the whole board is the incoming picture (params: flash float = 0.9; gridColor vec4 = vec4(0.05, 0.05, 0.08, 1.0) | gre, MIT)
+- `Funnel`: The outgoing image narrows into a curved funnel toward a point on the bottom edge and slides into it, its sides bending like a window minimized into a dock, revealing the incoming image behind it (params: target float = 0.7; curvature float = 0.8; shadow float = 0.5 | gre, MIT)
+- `FurShake`: The outgoing picture grows a thick coat of fur and shakes itself like a wet animal: the skin rolls from side to side, the long hair whips after it, and each lash leaves more of the coat in the colors of the incoming picture, which settles and grows smooth again (params: fur float = 0.13; density float = 80.0; shake float = 0.6 | preview 0.5 | gre, MIT)
+- `GalacticYear`: The outgoing picture turns into a leaning galaxy of its own colors, its heart setting off first and its rim last; the incoming picture is already in the bright heart and opens outward as every circle finishes its one full turn (params: lean float = 0.5; stars float = 1.0; glow float = 1.0 | preview 0.5 | gre, MIT)
+- `Gallery`: The camera pulls back from the outgoing image to show it as a slide hanging in a row on a wall in perspective, the row glides along as each slide turns away from the center, and the camera moves back in on the incoming slide until it fills the frame (params: direction float = 1.0; tilt float = 0.6; gap float = 0.15; zoom float = 2.0; reflection float = 0.3; background vec4 = vec4(0.07, 0.07, 0.08, 1.0) | gre, MIT)
+- `Gape`: The outgoing image is a rubber sheet with a short slit, pulled from its left and right sides: the slit gapes into an almond and then a wide oval hole, the picture around it stretching along the rim and squeezed across it, until the hole has swallowed the frame and shows the whole incoming image (params: center vec2 = vec2(0.5, 0.5); slit float = 0.22 | gre, MIT)
+- `GeometricCollage`: The incoming image arrives cut into a geometric poster of quarter discs, half discs, triangles and their complements: piece after piece swings in around a corner of its cell, a flat plate of color just ahead of it, and lands flat with a soft paper shadow (params: cells int = 2; stagger float = 1.0; plates bool = true; color1 vec4 = vec4(0.89, 0.22, 0.17, 1.0); color2 vec4 = vec4(0.97, 0.77, 0.15, 1.0); color3 vec4 = vec4(0.14, 0.32, 0.66, 1.0); shadow float = 0.6 | gre, MIT)
+- `GlassRelief`: The shapes of the incoming image rise through the outgoing one as clear molded glass, bending it and catching the light along their outlines; then the glass fills with the incoming image's colors, brightest parts first, and melts flat into it (params: refraction float = 1.0; shine float = 1.0; light vec2 = vec2(-0.6, 0.8) | gre, MIT)
+- `Gliders`: A flock of tiny five-cell gliders from the cellular automaton wriggles diagonally across a faint grid on the outgoing picture; every cell a glider brings to life turns into the incoming picture, so the new image is laid down in their wake (params: glow float = 0.85; cellColor vec4 = vec4(1.0, 0.95, 0.7, 1.0) | gre, MIT)
+- `GlintDissolve`: The bright points of the outgoing image sparkle into crisp four-point star glints that swell and twinkle up to the cut, then shrink back into the highlights of the incoming image, which stays sharp (params: size float = 0.15; threshold float = 0.6; intensity float = 2.0; diagonals bool = false; rotation float = 0.0; rainbow float = 0.35; tint vec3 = vec3(1.0, 0.95, 0.85) | preview 0.5 | gre, MIT)
+- `GlitchBands`: A crossfade with glitchy horizontal bands and color shifts (params: ampx float = 1.0; ampy float = 1.0 | Yoni Maltsman @friendlyspinach, MIT)
+- `GlitchDisplace`: Blocks of the image are displaced in a glitch that flashes into the incoming image (Matt DesLauriers, MIT)
+- `GlitchFlicker`: A flickering glitch with RGB offset, ghosting and scanlines that flashes back to the outgoing image (params: frameRate float = 24.0; rgbOffset float = 0.014; blockAmount float = 0.72; ghostAmount float = 0.62; redCyan float = 0.58; scanline float = 0.075 | preview 0.15 | bread, MIT)
+- `GlitchMemories`: A crossfade with glitchy, color-shifted blocks (Gunnar Roth, MIT)
+- `GlitterDissolve`: The image becomes a shimmering field of tiny diamond sequins that flip over in 3D at random moments, each lifting and tilting on its own axis and flashing a glint of light, and land on the incoming image (params: tiles float = 20.0; hexagons bool = false; sparkle float = 1.0; glint vec3 = vec3(1.0, 0.97, 0.9); seed float = 0.0; backColor vec4 = vec4(0.04, 0.04, 0.05, 1.0) | gre, MIT)
+- `Globe`: The outgoing image curls round into a shaded globe like a world map over a soft blurred backdrop; the globe spins half a turn to bring the incoming image round from its far side, which then unrolls flat to fill the frame (params: size float = 0.42; shading float = 0.7 | gre, MIT)
+- `GlowDissolve`: The incoming image spreads over the outgoing one with a hot, glowing edge (params: uLineWidth float = 0.1; uSpreadClr vec3 = vec3(1.0, 0.0, 0.0); uHotClr vec3 = vec3(0.9, 0.9, 0.2); uPow float = 5.0; uIntensity float = 1.0 | preview 0.75 | hjm1fb, MIT)
+- `GoldenAngle`: The outgoing image turns into a sunflower of flat color seeds; the angle between them drifts off the golden angle, so they line up into sweeping spirals, then thirteen straight rays, then spirals the other way, while one arm after another takes the colors of the incoming image, and the seeds clear up into it (params: seeds float = 900.0; drift float = 1.1 | preview 0.4 | gre, MIT)
+- `GoldenHour`: The sun sinks over the outgoing picture: its light turns golden, then red, and the bright parts cast long shadows that stretch sideways across it; at dusk the picture changes and the sun rises from the other side on the incoming one, its shadows pointing the other way and shortening back to noon (params: reach float = 0.3; dusk float = 0.85; goldColor vec4 = vec4(1.0, 0.76, 0.48, 1.0); sunsetColor vec4 = vec4(1.0, 0.42, 0.21, 1.0); skyColor vec4 = vec4(0.55, 0.6, 0.9, 1.0) | gre, MIT)
+- `GoldenSpiral`: Thin guide lines divide the outgoing image like a golden rectangle into ever smaller squares; a hand sweeps a quarter turn through the biggest one, then the next and the next, faster and faster into the eye of the spiral, revealing the incoming image and tracing the golden spiral behind it (params: lines float = 0.85; lineColor vec4 = vec4(1.0, 0.95, 0.85, 1.0) | gre, MIT)
+- `GooeyWipe`: Soft, glossy blobs of liquid pop up over the outgoing image, swell and melt into each other, revealing the incoming image until they cover the whole frame (params: blobs float = 5.0; smoothness float = 0.5; highlight vec4 = vec4(1.0, 1.0, 1.0, 0.7); shadow vec4 = vec4(0.0, 0.0, 0.0, 0.3) | gre, MIT)
+- `GravityLens`: A black disk appears and grows, bending the outgoing image around it like a heavy mass bends light: the image is stretched into a bright ring at the disk's edge and swallowed until the frame is black, then the disk shrinks back, unbending the incoming image (params: center vec2 = vec2(0.5, 0.5); strength float = 0.6; glow float = 0.6; hole vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `GridFlip`: The image splits into a grid of cards that lift apart and turn over in perspective one after another, each one showing its part of the incoming image on its back (params: size ivec2 = ivec2(4); pause float = 0.1; dividerWidth float = 0.05; bgcolor vec4 = vec4(0.0, 0.0, 0.0, 1.0); randomness float = 0.1 | TimDonselaar, MIT)
+- `Grisaille`: A warm brown wash is brushed over the outgoing picture until it is a sepia monochrome; under the brush the monochrome turns into the incoming picture, then transparent color glazes are brushed on one hue at a time, warm colors first, then greens, then blues, until it is in full color (params: warmth float = 0.7; brushiness float = 0.6 | gre, MIT)
+- `Halftone`: The image breaks into printed halftone dots whose size follows its shades, the dots reshape into the incoming image, then merge back into it (params: dots float = 28.0; angle float = 45.0; paper vec4 = vec4(1.0, 1.0, 1.0, 1.0) | gre, MIT)
+- `HandPlane`: A hand plane takes long strokes along the outgoing picture in overlapping lanes; each stroke lifts the picture off as a thin shaving that rolls up into a fat curl riding ahead of the blade, and the freshly planed surface left behind is the incoming picture (params: lanes float = 4.0; seed float = 3.0 | gre, MIT)
+- `HandPrints`: Warm hands press the outgoing image one after another, each leaving the print of its palm and fingers in the incoming image; the warmth spreads out of the prints until they run together over the whole frame (params: size float = 1.35; warmth vec4 = vec4(1.0, 0.4, 0.05, 0.4) | gre, MIT)
+- `Headlong`: The outgoing image turns into flat dark shapes on an empty page and the view plunges headlong into its emptiest spot, the shapes rushing out past; in the void a tiny silhouette of the incoming image appears, grows all the way and fills in with its colors (params: depth float = 5.0; vivid float = 1.5 | preview 0.5 | gre, MIT)
+- `HeartWipe`: A heart grows from the center with a little heartbeat to reveal the incoming image (params: center vec2 = vec2(0.5, 0.5); smoothness float = 0.006; pulse float = 0.5; glowColor vec3 = vec3(1.0, 0.85, 0.9); glow float = 0.3 | gre, MIT)
+- `HeatHaze`: Shimmering heat waves rise through the frame, strongest at the bottom, making the outgoing image wobble like the air over hot asphalt; the incoming image shows through the haze and settles as it calms (params: strength float = 0.04; scale float = 6.0; speed float = 2.0 | preview 0.45 | gre, MIT)
+- `HerringboneFold`: The outgoing image collapses along a herringbone of zigzag creases like a folded map: in one motion it pleats in both directions at once, its facets lit and shaded in alternation, into a small compact packet that drops out of the frame, revealing the incoming image under its shadow (params: rows float = 4.0; shadow float = 0.6 | gre, MIT)
+- `Hexagonalize`: Both images turn into hexagons, crossfade, then sharpen again (params: steps int = 50; horizontalHexagons float = 20 | Fernando Kuteken, MIT)
+- `Highlighter`: Fat marker lines are drawn one after another down the frame, each showing the incoming image in glowing fluorescent ink over a paled outgoing image, darker where lines overlap, until the ink dries into the plain incoming image (params: lines float = 5.0; transparency float = 0.55 | gre, MIT)
+- `HingedSquares`: The image is cut into squares that turn in alternate directions while staying hinged at their corners, so the sheet opens into a checkerboard of diamonds showing the incoming image; those diamonds then turn back into place and close the sheet (params: cells int = 5; shading float = 0.6; zoom float = 0.5 | gre, MIT)
+- `Hologram`: The outgoing image turns into a flickering hologram (blue by default) with scanlines and jittering rows, breaks up, and the hologram resolves into the incoming image in full color (params: tint vec3 = vec3(0.2, 0.75, 1.0); background vec4 = vec4(0.0, 0.02, 0.05, 1.0); scanlines float = 150.0; jitter float = 0.04; flicker float = 0.6 | gre, MIT)
+- `HoneyDrip`: The outgoing image sags like honey hanging from the top of the frame: its bottom gathers into one heavy amber drop that pulls the middle into a thinning glossy thread, the thread snaps, the drop falls out of the frame and the rest springs back up, revealing the incoming image (params: snap float = 0.55; gloss float = 0.7 | gre, MIT)
+- `Honeycomb`: The image splits into hexagons that spin and shrink away in a wave from the center, uncovering the incoming image (params: size float = 6.0 | gre, MIT)
+- `HoneycombFill`: A wax honeycomb shows through the outgoing picture and golden honey rises in its cells at staggered times, a little earlier near the bottom: each cell fills from its bottom point with a bright surface line, the honey is the incoming picture seen through amber and slightly magnified, then the amber and wax clear into the incoming picture (params: size float = 5.0; honeyColor vec4 = vec4(1.0, 0.66, 0.16, 1.0); waxColor vec4 = vec4(0.97, 0.86, 0.55, 1.0) | gre, MIT)
+- `HorizontalClose`: The incoming image closes in from the top and bottom edges toward the middle (preview 0.6 | martiniti, MIT)
+- `HorizontalHold`: The picture loses its horizontal hold like an old TV: it shears into diagonal bands that slide sideways and wrap around, separated by a slanted blanking bar that carries the incoming image in, then the shear straightens, wobbles and locks (params: slips int = 3; shear float = 1.25; barWidth float = 0.14; barColor vec4 = vec4(0.02, 0.02, 0.03, 1.0) | gre, MIT)
+- `HorizontalOpen`: The incoming image opens from a line in the middle toward the top and bottom edges (martiniti, MIT)
+- `HsvFade`: A crossfade through the HSV color space that cycles through hues (nwoeanhinnogaehr, MIT)
+- `HueDepth`: The outgoing picture's colors are read as depth, reds and oranges nearest, greens farther and blues farthest, and the camera flies forward into it: each color swells and leaves in its turn, warm parts first, holes opening from the middle of the view, and the blues go last onto the incoming picture, which draws closer behind them (params: span float = 1.6 | gre, MIT)
+- `HyperbolicMosaic`: The camera pulls back and the outgoing image turns out to be one tile of a curved mosaic on a hyperbolic plane, six tiles meeting at every corner and shrinking endlessly toward a round rim, alternating between the two images; the mosaic glides one tile over and the camera pushes into the incoming image (params: joints float = 0.6 | gre, MIT)
+- `IceFerns`: Ferns of ice shoot out one after another across the outgoing picture and grow needle by needle until they meet; each needle is a clear facet that shows the incoming picture a little out of place, then the ice clears and every facet slides into line (params: bend float = 1.0; shine float = 1.0; size float = 1.0 | gre, MIT)
+- `ImpactFrames`: The outgoing image takes a hit: jagged rays close in and snap it into a stark black and white ink drawing, scratched by speed lines that are redrawn on a beat; the incoming image bursts out of the center as a second drawing, in red on white, then its real colors shoot out along the same rays (params: ink vec4 = vec4(0.04, 0.03, 0.07, 1.0); paper vec4 = vec4(0.98, 0.97, 0.94, 1.0); accent vec4 = vec4(0.95, 0.1, 0.16, 1.0); threshold float = 0.5; scratches float = 1.0; zoom float = 0.28 | preview 0.47 | gre, MIT)
+- `Inchworm`: The outgoing image crawls out of the frame like an inchworm: its back edge creeps forward and the picture humps up into a tall shaded arch, then its front edge reaches ahead and the arch flattens, two strides, uncovering the incoming image behind (params: arch float = 1.0 | gre, MIT)
+- `InkBleed`: The incoming image spreads over the outgoing one like drops of ink in water, blooming from a few points with curling, wispy edges and a darker rim, until it fills the frame (params: drops float = 4.0; tendrils float = 0.7; rim float = 0.5; seed float = 3.0 | gre, MIT)
+- `InsetWipe`: A rectangle anchored in a corner, on an edge or in the center grows until the incoming image fills the frame, revealing it in place without scaling it; in reverse, the outgoing image shrinks into the rectangle (params: anchor vec2 = vec2(1.0, 1.0); smoothness float = 0.0; borderWidth float = 0.0; borderColor vec4 = vec4(1.0, 1.0, 1.0, 1.0); reverse bool = false | preview 0.5 | gre, MIT)
+- `InsideCube`: The camera stands inside a cube: the outgoing image covers the wall in front of it and the view turns toward the next inner wall, so the outgoing image swings away in perspective as the incoming one turns into view, the walls darkening into the shaded inner corner between them (params: direction vec2 = vec2(1.0, 0.0); fov float = 90.0; shading float = 0.6; background vec4 = vec4(0.09, 0.09, 0.1, 1.0) | gre, MIT)
+- `InterlaceWipe`: The incoming image loads over the outgoing one like an interlaced picture on a slow connection: a first pass sweeps down drawing it in big blocky rows, then each new pass sweeps down again at twice the detail until the picture is sharp (params: rows float = 120.0; passes int = 5; glow float = 0.5 | preview 0.2 | gre, MIT)
+- `InvertedPageCurl`: The outgoing image curls away like a page, revealing the incoming one (Hewlett-Packard, BSD 3 Clause)
+- `IrisFold`: Folded paper strips of the incoming image slide in one after another around a shrinking polygonal hole, each turned a little from the last so their creased edges spiral inward, until the hole closes on the center (params: sides int = 5; rounds int = 3; twist float = 0.16; shading float = 0.6 | gre, MIT)
+- `JacquardWeave`: The outgoing picture turns into a cloth of upright threads, which dive one by one, in a satin order, under crosswise threads dyed as the incoming picture; then the weave flattens into it (params: threads float = 60.0; sheen float = 0.5 | preview 0.5 | gre, MIT)
+- `JetStreams`: Winds blow in opposite directions along rows of the outgoing picture, drawing it into the bands, curls and oval storm of a giant planet; the bands take the colors of the incoming picture strand by strand, and the same winds carry it into place (params: bands float = 5.0; wind float = 1.0; storm float = 1.0 | gre, MIT)
+- `Kaleidoscope`: A crossfade through a spinning kaleidoscope (params: speed float = 1.0; angle float = 1.0; power float = 1.5 | nwoeanhinnogaehr, MIT)
+- `KeyholeWipe`: A keyhole grows steadily from the center until the incoming image fills the frame, its bevelled rim and inner shadow making it read as a hole cut in a plate (params: center vec2 = vec2(0.5, 0.5); rim float = 0.6; smoothness float = 0.002 | gre, MIT)
+- `KickSnare`: The change lands on two beats: the first punch swaps only the light and color masses, so the outgoing picture's details stand drawn over the incoming one's blurred colors; the second snaps the details over too (params: punch float = 0.16; spread float = 0.07 | preview 0.45 | gre, MIT)
+- `Kite`: The outgoing picture pinches by its corners into a diamond kite with a taped hem and a ribbon tail of bows; it catches the wind, tugs on its string and swoops from side to side as it climbs away, fluttering and shrinking, into the sky of the incoming picture (params: flutter float = 0.6; shading float = 0.6; ribbon vec4 = vec4(0.85, 0.25, 0.15, 1.0); lineColor vec4 = vec4(0.15, 0.15, 0.15, 0.8) | gre, MIT)
+- `Knead`: The outgoing image is kneaded like dough: its two halves squeeze and slide past each other into two rows, again and again, until the picture is drawn out into thin layers; the layers of the incoming image are pressed in between them, then the incoming image is unkneaded back into one picture (params: kneads int = 3; shadow float = 0.5; backColor vec4 = vec4(0.1, 0.1, 0.1, 1.0) | gre, MIT)
+- `Ladle`: Ladleful after ladleful of the incoming picture is poured into the outgoing one; each pour spreads as a round pool that shoves everything around it aside, squeezing the outgoing picture and the earlier pools into thin veins, until a last big pour pushes the rest out of the frame (params: pours float = 7.0 | gre, MIT)
+- `LayoutGrid`: The frame splits into an asymmetric magazine grid as paper gutters open between the panels; panel after panel in reading order, the incoming image pushes the outgoing one out of its panel from a different side, a colored accent band between them, then the gutters close over the full incoming image (params: gutter float = 0.04; overlap float = 0.55; band float = 0.22; shadow float = 0.4; paper vec4 = vec4(0.96, 0.95, 0.91, 1.0); accent vec4 = vec4(0.93, 0.27, 0.2, 1.0) | gre, MIT)
+- `LeafWipe`: A leaf shape grows from the center to reveal the incoming image (preview 0.5 | @Flexi23, MIT)
+- `LedWall`: The picture zooms into a giant LED screen of round glowing diodes on a dark panel; a refresh wave sweeps across it, each diode flicking with a bright pop as it switches to the incoming image, then the diodes melt back into the plain picture (params: cells float = 24.0; glow float = 0.6; flash float = 0.7; zoom float = 0.15; triads bool = false; direction vec2 = vec2(1.0, 0.0); panel vec4 = vec4(0.02, 0.02, 0.025, 1.0) | gre, MIT)
+- `LeftRight`: The outgoing image shrinks away to the left while the incoming one slides in from the right (zhmy, MIT)
+- `LensFlare`: A bright light sweeps across the frame and flares the lens: a long thin horizontal streak, a glowing core and a trail of colored ghost reflections; at its peak the incoming image spreads out from the light under its glare (params: angle float = -12.0; height float = 0.18; intensity float = 1.0; color vec3 = vec3(0.35, 0.6, 1.0) | gre, MIT)
+- `LensPush`: The incoming image pushes the outgoing one out of frame as if seen through a wide-angle lens: the frame bulges and bends the seam while the images speed past, with motion blur, color fringes toward the edges and a light vignette, then flattens back as the push lands (params: direction vec2 = vec2(-1.0, 0.0); strength float = 0.7; fringe float = 0.5; blur float = 0.35 | gre, MIT)
+- `LensWipe`: A round glass lens grows from a point over the outgoing image, casting a soft shadow on it, and shows the incoming image magnified through it, with a bright bevelled rim and faint color fringes; as the lens fills the frame the magnification relaxes until the incoming image lies flat (params: center vec2 = vec2(0.5, 0.5); strength float = 0.5; shading float = 0.6 | gre, MIT)
+- `Lichen`: Lichen colonizes the outgoing picture like a rock in time-lapse: lobed rosettes of pale sage and orange crust start at scattered spots and creep outward, with a paler growing margin, radial lobes and tiny fruiting cups; behind the margin the old crust flakes away in islands onto the incoming picture, until the colonies meet and the last of the crust falls off (params: colonies float = 3.0; lichenColor vec4 = vec4(0.74, 0.8, 0.62, 1.0); accentColor vec4 = vec4(0.94, 0.64, 0.2, 1.0) | gre, MIT)
+- `LichtenbergBurn`: A branching discharge figure burns slowly into the outgoing picture from one point: a glowing ember front creeps out along fern-like channels, singeing the picture just ahead of it, and the burnt-through channels fill in between onto the incoming picture (params: origin vec2 = vec2(0.5, 0.0); branches int = 7 | gre, MIT)
+- `LightRays`: Shafts of light burst from the highlights of the outgoing image and stream outward from a slowly drifting center; at their peak the incoming image takes over and its own rays shrink back into its highlights (params: center vec2 = vec2(0.5, 0.6); drift float = 0.15; reach float = 0.6; threshold float = 0.65; intensity float = 1.5; tint vec3 = vec3(1.0, 0.82, 0.55) | preview 0.5 | gre, MIT)
+- `LightStreaks`: The highlights of the outgoing image flare into long horizontal (or vertical) lens streaks while it smears with motion blur; at the peak the incoming image takes over and its streaks shrink back into its highlights as it sharpens (params: reach float = 0.6; threshold float = 0.7; intensity float = 1.5; tint vec3 = vec3(0.45, 0.7, 1.0); blur float = 0.1; vertical bool = false | gre, MIT)
+- `LightWipe`: A band of intense light sweeps across the frame like a glint on glass, blooming the highlights of both images, and leaves the incoming image behind it (params: direction vec2 = vec2(1.0, -0.35); width float = 0.04; intensity float = 1.2; color vec3 = vec3(1.0, 0.86, 0.66) | gre, MIT)
+- `LightningFlash`: Forked lightning bolts crack down from the top of the frame, the screen flashes white in a few stuttering strobes, and the incoming image appears lit by the last flickers as they fade out (params: bolts int = 2; strike float = 0.55; seed float = 0.0; color vec3 = vec3(0.75, 0.85, 1.0); glow float = 0.5; flashes int = 3 | preview 0.2 | gre, MIT)
+- `LightningRift`: Lightning strikes the outgoing picture a few times: each forked bolt cracks down as a white-hot slit through which the incoming picture already shows, and the slits widen from their channels until they swallow the frame (params: strikes int = 3; jag float = 0.6 | gre, MIT)
+- `LineFeed`: The incoming image is printed like text on a terminal: line after line, the whole frame jolts up one row, pushing the outgoing image up, and a block cursor types the new row in cell by cell from left to right over a dimmed preview of the line (params: rows int = 6; cells int = 24; cursor vec4 = vec4(0.62, 1.0, 0.72, 1.0) | gre, MIT)
+- `Linkup`: The outgoing image breaks into a board of dots in four of its inks; neighbors of the same ink reach out and join into pills, bends and big soft-cornered shapes; dot by dot they let go, shrink and come back in the incoming image's inks, join again and swell into the incoming image (params: pitch float = 0.125; vivid float = 1.5 | preview 0.4 | gre, MIT)
+- `LiquidFill`: The incoming image rises over the outgoing one like liquid filling a glass, its surface sloshing in waves, lit by a bright meniscus line, bending the image just below it, with a few bubbles rising through it (params: direction vec2 = vec2(0.0, 1.0); amplitude float = 0.06; waves float = 1.5; highlight vec4 = vec4(1.0, 1.0, 1.0, 0.8); refraction float = 0.03; bubbles float = 0.5 | gre, MIT)
+- `LissajousTiles`: The image breaks into a grid of tiles that swirl along Lissajous curves, in a Scanimate style, and flip one by one to the incoming image before settling back (params: speed float = 0.5;; freq vec2 = vec2(2.,3.);; offset float = 2.;; zoom float = 0.8;; fade float = 3.; | Boundless <info@boundless-beta.com>, MIT)
+- `LumaWipe`: A wipe that follows the brightness of a grayscale mask (the luma texture) (needs texture: luma | gre, MIT)
+- `LuminanceMelt`: The outgoing image melts away in noisy vertical streaks, depending on its brightness (params: direction bool = true; l_threshold float = 0.8; above bool = false | 0gust1, MIT)
+- `Luminol`: The room dims on the outgoing image and mist is sprayed over it in puffs; wherever a puff lands, a ragged blot glows forensic blue with flecks around it and shows the incoming image in that cold light, brightest just after it lands; the blots spread and join while the room lights come back up on the incoming image in full color (params: interval float = 1.0; dim float = 0.35; glow vec4 = vec4(0.25, 0.65, 1.0, 1.0) | preview 0.42 | gre, MIT)
+- `MarblingDissolve`: The incoming image floats onto the outgoing one in thin bands of ink that a rake drags into zigzags and a fine comb pulls into feathers, like marbled paper; the bands widen until they cover the frame and the combs pull back out, leaving the incoming image clean (params: tines float = 6.0; pull float = 0.12; bands float = 12.0; veins float = 0.5 | gre, MIT)
+- `MeltedCrayons`: A row of crayons melts along the top edge and their colored wax runs down over the outgoing image as a wavy sheet led by wobbly drips with a heavy bead at each tip; through the wax the incoming image shows, stained with the crayon colors in the fresh drips and clearing as the wax settles (params: crayons float = 8.0; wax float = 0.75; colorA vec4 = vec4(0.92, 0.18, 0.22, 1.0); colorB vec4 = vec4(1.0, 0.8, 0.15, 1.0); colorC vec4 = vec4(0.15, 0.45, 0.95, 1.0) | gre, MIT)
+- `Merger`: Two small dark bodies appear in the outgoing picture and circle each other, bending it around them; they spiral in faster and faster, their wake throwing out two winding arms that carry the incoming picture, and when they merge a burst runs outward and the arms tighten into rings that shake the picture and die away (params: strength float = 0.05; turns float = 2.0; burst float = 0.45; body vec4 = vec4(0.0, 0.0, 0.0, 1.0) | preview 0.5 | gre, MIT)
+- `MicroBrickCascade`: The outgoing image fractures into a dense wall of tiny square tiles. A diagonal cascade releases the tiles in staggered waves, causing them to fall and drift aside while the incoming image is revealed beneath. (params: tileSize float = 0.018; fall float = 1.10; drift float = 0.35; diagonal float = 0.82; stagger float = 0.45; softness float = 0.22; glow float = 0.45 | Gilad Levi, MIT)
+- `Minesweeper`: The outgoing image becomes a board of raised tiles; clicks flood open lobed regions onto the incoming image, the tiles bordering hidden mines showing how many touch them, then the mines open one by one and their numbers fade away (params: rows float = 10.0; mines float = 0.12; highlight vec4 = vec4(1.0, 1.0, 1.0, 0.55); shade vec4 = vec4(0.36, 0.38, 0.42, 0.6); plate vec4 = vec4(0.8, 0.8, 0.8, 0.7); one vec4 = vec4(0.1, 0.2, 0.95, 1.0); two vec4 = vec4(0.05, 0.5, 0.1, 1.0); three vec4 = vec4(0.88, 0.08, 0.08, 1.0); flash vec4 = vec4(0.95, 0.15, 0.1, 0.7) | gre, MIT)
+- `MoireWipe`: Two sets of fine concentric rings, centered on two points that drift toward each other, overlay the image and interfere into a shifting moire of wide bands; the bands open onto the incoming image and widen until it fills the frame, while the thin dark and light ring lines fade away (params: density float = 36.0; bands float = 3.0; drift float = 0.25; lines float = 0.5 | gre, MIT)
+- `Morph`: A crossfade in which each image is displaced by the other's colors, like a morph (params: strength float = 0.1 | paniq, MIT)
+- `Mosaic`: The view pans across a mosaic of rotated tiles from both images and settles on the incoming one (params: endx int = 2; endy int = -1 | Xaychru, MIT)
+- `MotionDrift`: The video loses its key frame: the pixels of the outgoing picture keep drifting along the motion of the incoming one, block by block, until its outlines and then the rest of it break through (params: rows float = 26.0; drift float = 0.6 | preview 0.5 | gre, MIT)
+- `MultiplyBlend`: A crossfade through the multiplied blend of both images (Fernando Kuteken, MIT)
+- `Multitude`: On each of four beats the outgoing picture multiplies into nine times as many copies of itself, up to thousands, and the copies take on the colors of their place in the incoming picture until the crowd draws it; a last beat brings in its detail (params: tint float = 1.0; bounce float = 0.9; punch float = 0.05 | gre, MIT)
+- `NailPolish`: The incoming picture is lacquered over the outgoing one in three glossy strokes, middle first then left and right, each a wet coat with a rounded brush end pushing a bead of lacquer, a window highlight, a thick refracting edge and fine brush streaks that level out as it dries (params: gloss float = 0.7; streaks float = 0.6 | gre, MIT)
+- `Nightfall`: Night crosses the frame like the shadow line of a turning globe: a warm dusk glows along its curved edge and dims the outgoing image into blue moonlight that keeps it legible, then a second curved edge glows rose as dawn and brings up the daylight on the incoming image (params: direction vec2 = vec2(1.0, 0.2); night float = 0.7; darkness float = 0.8; bow float = 0.5; dusk vec3 = vec3(1.0, 0.52, 0.24); dawn vec3 = vec3(1.0, 0.66, 0.62); moon vec3 = vec3(0.42, 0.56, 1.0) | gre, MIT)
+- `NoiseDissolve`: The incoming image appears pixel by pixel in random noise (towrabbit, MIT)
+- `OutlineCrumble`: Thin cracks run through the outgoing image along its own outlines, then the pieces they cut sag loose and fall away one after another from the top, tumbling and shrinking into the incoming image beneath (params: cells float = 4.0; follow float = 4.0 | preview 0.5 | gre, MIT)
+- `OutlineFill`: The incoming image is colored in from its own outlines: they appear first as thin lines over the outgoing image, then its colors spread out from every outline with a soft, darker wet edge, and the widest plain areas fill in last (params: reach float = 0.25; threshold float = 0.4 | gre, MIT)
+- `OutlineTear`: The outgoing image tears across along its own strongest outline, such as a horizon, showing white paper fibers; the torn top is pulled up and the bottom drops down, casting soft shadows on the incoming image (params: rim float = 0.012; roughness float = 0.025; paper vec4 = vec4(1.0, 0.98, 0.94, 1.0); shadow vec4 = vec4(0.0, 0.0, 0.0, 0.4) | gre, MIT)
+- `Overexposure`: A crossfade through a washed-out, overexposed white (params: strength float = 0.6 | Ben Zhang, MIT)
+- `PaintBucket`: The incoming image is poured in like a paint-bucket fill from two points: the areas of its picture that match the paint's colour flood in almost at once and stop at their outlines, then the bucket's tolerance widens and the other shapes fill in one after another, a light sheen running along the advancing fill (params: seedA vec2 = vec2(0.3, 0.7); seedB vec2 = vec2(0.75, 0.25); hold float = 0.8 | gre, MIT)
+- `PaintDissolve`: The incoming image is painted over the outgoing one in layers of brush strokes, broad flat strokes of its colors first, then smaller and smaller ones, until the last fine strokes lay down its full detail (params: brushSize float = 0.3; angle float = 25.0; crossing float = 0.5; impasto float = 0.6 | gre, MIT)
+- `PaperFold`: The outgoing image is a sheet of paper that folds in half in 3D along a vertical crease, then in half again along a horizontal one, its lit and shaded faces turning to show the back of the paper, and the small folded packet flies off the frame, leaving its shadow on the incoming image underneath (params: direction vec2 = vec2(1.0, 0.5); tilt float = 0.6; shading float = 0.6; paper vec4 = vec4(0.95, 0.94, 0.9, 1.0) | preview 0.2 | gre, MIT)
+- `PaperLayers`: The incoming image is rebuilt as a stack of cut paper sheets, one per band of brightness: from the darkest to the lightest, each sheet slides in lifted above the stack, drops into place with a soft shadow on the sheets below, then the paper flattens into the photo (params: layers int = 5; colorful float = 0.7; shadow float = 0.6; paper vec4 = vec4(0.97, 0.94, 0.88, 1.0) | preview 0.6 | gre, MIT)
+- `PaperPlane`: The outgoing image is folded into a paper plane: its two left corners fold back to the middle, it folds in half behind itself, the wings fold out, and the plane banks and glides away into the distance over the incoming image (params: shading float = 0.5; paper vec4 = vec4(0.96, 0.95, 0.91, 1.0) | gre, MIT)
+- `PaperTear`: The outgoing image tears in two along a ragged line, and the halves are pulled apart to reveal the incoming one (params: roughness float = 0.12; tilt float = 0.1; rim float = 0.012; paper vec4 = vec4(1.0, 0.98, 0.94, 1.0); shadow vec4 = vec4(0.0, 0.0, 0.0, 0.35) | gre, MIT)
+- `ParallaxPush`: The camera tracks sideways past a dark, out-of-focus pillar standing close to the lens: the pillar rushes across the frame while the images far behind it drift slowly the same way with a slight push in, and the cut to the incoming image happens hidden behind it (params: direction vec2 = vec2(-1.0, 0.0); parallax float = 0.1; width float = 0.45; blur float = 0.5; pillar vec4 = vec4(0.2, 0.17, 0.15, 1.0) | gre, MIT)
+- `Perforate`: A row of perforation holes is punched across the outgoing picture along a gentle wave; the lower half tears away along the holes from left to right, bending down behind the tear and dropping off, then the upper half tears off the top edge from right to left and falls the same way, revealing the incoming picture (params: wave float = 0.05 | gre, MIT)
+- `PerlinDissolve`: The incoming image appears through blobs of Perlin noise (params: scale float = 4.0; smoothness float = 0.01; seed float = 12.9898 | Rich Harris, MIT)
+- `PhotoDevelop`: The outgoing image washes out to a blank cream card, then the incoming image develops on it like an instant photo: shadows first, faint and tinted, then its contrast and colors come up and it settles (params: card vec4 = vec4(0.93, 0.91, 0.85, 1.0); wash float = 0.35; tint float = 0.8 | preview 0.6 | gre, MIT)
+- `Photocopy`: The outgoing image is photocopied again and again on a beat, each copy flashing out more skewed, shrunk and crushed to grainy black-and-white toner with dust and dark lid borders; at the worst copy it has become the incoming image, whose copies then come back cleaner until it is the original (params: copies float = 4.0; loss float = 0.8; toner vec4 = vec4(0.07, 0.07, 0.08, 1.0); lamp vec4 = vec4(0.86, 1.0, 0.9, 0.55) | gre, MIT)
+- `Physarum`: A slime mold spreads over the outgoing picture as in a time-lapse: a glowing yellow fan with a lobed margin creeps out from one spot, and behind the margin it breaks up into a mesh of yellow tubes that open onto the incoming picture; the tubes swell, lose their yellow and merge as they age until the mesh closes into the whole incoming picture (params: originX float = 0.18; originY float = 0.25; density float = 4.0; moldColor vec4 = vec4(1.0, 0.84, 0.22, 1.0) | gre, MIT)
+- `PinchLift`: The outgoing image is pinched at one point like a handkerchief: its sides drop and swing in under the pinch, gathering into hanging pleats, then it is let go and falls down out of the frame, revealing the incoming image behind its shadow (params: center vec2 = vec2(0.5, 0.8); pleats float = 9.0; depth float = 0.8; swing float = 0.5; shadow float = 0.6 | gre, MIT)
+- `Pinwheel`: A spinning pinwheel reveals the incoming image (params: speed float = 2.0 | Mr Speaker, MIT)
+- `PixelStretch`: A line sweeps across the frame and drags the outgoing image's pixels behind it as long streaks, which shorten as it goes and reveal the incoming image (params: direction vec2 = vec2(1.0, 0.0); stretch float = 0.45; chroma float = 0.5; softness float = 0.03; jitter float = 0.5 | preview 0.6 | gre, MIT)
+- `Pixelize`: Both images pixelate, crossfade, then sharpen again (params: squaresMin ivec2 = ivec2(20); steps int = 50 | gre, MIT)
+- `PlasmaDissolve`: A flowing plasma of sine waves, as in the old demos, draws moving bands through which the incoming image spreads like tendrils, with a glowing edge (params: scale float = 3.0; smoothness float = 0.1; flow float = 1.0; edgeColor vec3 = vec3(1.0, 0.45, 0.9); edgeStrength float = 0.6 | gre, MIT)
+- `PlusWipe`: A plus-shaped cross grows from the center and widens its arms until the incoming image fills the frame (params: smoothness float = 0.01; reverse bool = false | gre, MIT)
+- `PointCharges`: Charges appear in the outgoing picture, each holding a small view of the incoming one in a glass bead; they orbit and grow while the outgoing picture bends and pours around them, then one of them takes the center and opens onto the incoming picture as the others are pushed out of the frame (params: charges float = 4.0; turns float = 0.6; rim float = 0.7 | gre, MIT)
+- `PolkaDotsCurtain`: The incoming image appears through growing polka dots (params: dots float = 20.0; center vec2 = vec2(0, 0) | bobylito, MIT)
+- `PopIn`: The incoming image pops in as a rounded card over the outgoing one, with an elastic overshoot: too big, a bit small, then it settles into the full frame as its corners square off (params: center vec2 = vec2(0.5, 0.5); bounce float = 1.0; corner float = 0.12; shadow float = 0.5 | preview 0.15 | gre, MIT)
+- `PosterPaste`: The incoming image is pasted over the outgoing one as a poster, sheet after sheet: each wet sheet drops onto the wall hanging loose from its top edge with a soft shadow, then a brush smooths it on from top to bottom, leaving wrinkles and air bubbles that flatten out and seams that fade as the paste dries (params: sheets float = 4.0; wrinkles float = 0.6 | gre, MIT)
+- `Pound`: Blow after blow lands on the outgoing picture as if pounding dough thin: each blow jolts the frame and spreads the picture outward from where it hit, the spread stays, and where it has been beaten thinnest it tears into lacy pores that stretch with it and open onto the incoming picture (params: blows float = 6.0 | gre, MIT)
+- `PowerKaleido`: The image folds into an animated kaleidoscope before revealing the incoming one (params: scale float = 2.0; z float = 1.5; speed float = 5. | Boundless, MIT)
+- `PrimaryLights`: The lights dim on the outgoing image and three round beams of red, green and blue light glide in from three sides, each showing the incoming image in its own color; where they overlap the colors add up, and where all three meet the incoming image appears in full color, until the merged beam fills the frame (params: darkness float = 0.6; softness float = 0.06; glow float = 0.5 | gre, MIT)
+- `Primitives`: Flat red, yellow and blue circles, squares and triangles pop onto the outgoing picture one after another with a springy overshoot and a little spin, the incoming picture popping inside each a beat later, until a last red ring opens from the middle over the whole frame (params: lag float = 0.07; color1 vec4 = vec4(0.91, 0.27, 0.2, 1.0); color2 vec4 = vec4(0.98, 0.76, 0.18, 1.0); color3 vec4 = vec4(0.13, 0.27, 0.66, 1.0) | gre, MIT)
+- `Prisms`: The frame is cut into 3D prisms that turn in a cascade, like a rotating billboard, from the outgoing image on one face to the incoming one on the next (params: slats int = 8; stagger float = 0.45; perspective float = 1.0; shading float = 0.6; horizontal bool = false; backColor vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `ProgressiveLoad`: The incoming picture loads over the outgoing one in passes, like a progressive image on a slow connection: gray blocks scan down the frame, then the blocks take their colors, then smooth into blurry gradients, and a last scan brings the full detail (params: blocks int = 18 | gre, MIT)
+- `ProjectorThrow`: The lights go down on the outgoing image and a projector throws the incoming one onto it: a small, blurred, keystoned picture of light lands on the scene, tinted by the colors it falls on, then grows, comes into focus and squares up until it fills the frame as the scene beneath it fades away (params: darkness float = 0.8; keystone float = 0.45; blur float = 0.015 | gre, MIT)
+- `Pupil`: The outgoing picture turns out to be what an eye is looking at: the view backs out of the pupil, which shrinks to a pinpoint in a huge iris whose fibers take their colors from the picture; the eye stares, its colors turn, and the pupil dilates wide open on the incoming picture (params: size float = 0.6; pinpoint float = 0.1; fibers float = 0.8; sclera vec4 = vec4(0.93, 0.92, 0.91, 1.0) | gre, MIT)
+- `Puzzle`: The image is cut into jigsaw puzzle pieces that lift one after another and fall away, revealing the incoming image (params: pieces float = 5.0; shadow float = 0.6 | gre, MIT)
+- `PuzzleCube`: The frame becomes the face of a twisty cube puzzle: dark gaps open between its cubies, then whole columns and rows of cubies turn a quarter turn around the cube one after another in 3D, each bringing the incoming image from the cube's side to the front, until the gaps close on the incoming image (params: size int = 3; gap float = 0.012; shading float = 0.6; background vec4 = vec4(0.04, 0.04, 0.05, 1.0) | gre, MIT)
+- `QuadTurn`: The image is cut into square tiles that turn in blocks of four like little turntables, a quarter turn at a time on two staggered grids, lifting over their neighbours and scrambling the outgoing image; a wave flips the tiles over to the incoming image, then the blocks turn back the same way until every tile is home (params: tiles int = 4; stagger float = 0.4; shadow float = 0.6; backColor vec4 = vec4(0.12, 0.12, 0.13, 1.0) | gre, MIT)
+- `QuadtreeBlocks`: The outgoing image breaks into a quadtree of flat color blocks, small where it is detailed and large where it is plain; the blocks merge into a few big squares that change color one by one, then split again, finer and finer, into the incoming image (params: tolerance float = 0.05; seams float = 0.35 | gre, MIT)
+- `Quicksilver`: Beads of mercury well up on the outgoing picture, each a curved mirror with the whole incoming picture in it; they tremble, roll together and run into one pool, whose sheet spreads over the frame with the last beads still rolling into it, then goes flat until its reflection is the picture itself (params: chrome float = 0.85; beadSize float = 1.0; shadow float = 0.5 | preview 0.4 | gre, MIT)
+- `RadialWipe`: A radial wipe that sweeps around the center like a clock hand (params: smoothness float = 1.0 | Xaychru, MIT)
+- `RainPuddle`: The outgoing picture is the reflection in a puddle when a shower starts: drops land all over it, each sending out little rings that bend the reflection and catch the light, the rings crowd as the rain gets heavy and open onto the incoming picture, then the shower stops and the water settles calm (params: dropSize float = 1.0; refraction float = 0.6; shine float = 0.6 | preview 0.5 | gre, MIT)
+- `RandomSquares`: The incoming image appears in random squares (params: size ivec2 = ivec2(10, 10); smoothness float = 0.5 | gre, MIT)
+- `Reassemble`: The outgoing image cracks into irregular shards that burst apart toward the viewer, each one turning over in 3D at its own moment, then fly back together and lock into place as the incoming image carried on their backs (params: rows int = 4; depth float = 0.8; spread float = 0.05; backColor vec4 = vec4(0.04, 0.04, 0.05, 1.0) | gre, MIT)
+- `Rebound`: Thin grooves divide the outgoing picture into a wall of bricks; a glowing ball bounces around the frame and every brick it touches flashes and shrinks away onto the incoming picture, midway the ball splits in two to clear the wall faster, and the last bricks pop out together (params: rows float = 6.0; speed float = 1.0; ballColor vec4 = vec4(1.0, 0.98, 0.9, 1.0) | gre, MIT)
+- `Recast`: The outgoing picture's own colors move to redraw the incoming one, each point finding the color around it that best matches what it must become; then the colors turn true (params: reach float = 0.75; strictness float = 24.0 | gre, MIT)
+- `RectangleCover`: A rectangle grows from the center to cover the outgoing image, then shrinks to reveal the incoming one (params: bgcolor vec4 = vec4(0.0, 0.0, 0.0, 1.0) | martiniti, MIT)
+- `RectangleIris`: The outgoing image shrinks into a small rectangle over a background color, then the incoming one grows from it (params: bgcolor vec4 = vec4(0.0, 0.0, 0.0, 1.0) | martiniti, MIT)
+- `ReededGlass`: A wide pane of reeded glass slides across the frame: behind its rounded vertical ribs the picture breaks into narrow, flipped and squeezed slices with faint color fringes, the outgoing image on the far side of the pane and the incoming one behind it, and where the pane has passed the incoming image is left clear (params: paneWidth float = 0.55; ribs float = 20.0; strength float = 1.0; shine float = 0.6 | gre, MIT)
+- `Reflow`: The outgoing image behaves like a paragraph in a text box that narrows from the right: thin gaps open between its lines and each row wraps its end onto the next line, while beside it the incoming image grows from fragments of its own top rows and unwraps back into one image as its box widens to the full frame (params: lines int = 7; paper vec4 = vec4(0.96, 0.95, 0.92, 1.0) | gre, MIT)
+- `Refraction`: The frame is seen through flowing liquid glass that bends the outgoing image more and more, with rainbow fringes, flares up as the incoming image takes over, then calms down and clears (params: strength float = 0.15; scale float = 2.5; dispersion float = 0.5; brightness float = 1.0 | gre, MIT)
+- `Resurface`: Like an ice resurfacer doing laps of a rink, a band drives counter-clockwise along the border of the outgoing picture and spirals inward lap after lap behind a bright squeegee line, leaving the incoming picture under a glossy, slightly rippled film of fresh water that dries as the machine moves on (params: laps float = 4.0; gloss float = 0.7 | gre, MIT)
+- `Revolve`: The outgoing image swirls and zooms with motion blur into the incoming one (params: center vec2 = vec2(0.46, 0.52); direction float = -1.0; maxRotation float = 1.95; peakZoom float = 2.22; swirl float = 2.85; barrel float = 0.38; motionBlur float = 1.0; switchStart float = 0.30; switchEnd float = 0.50; shadow float = 0.16 | preview 0.2 | bread, MIT)
+- `RibbonTwist`: The image twists like a ribbon around its horizontal center line, the twist travelling smoothly across its width, the outgoing image on its front and the incoming one on its back (params: spread float = 0.8; perspective float = 0.4; shading float = 0.6; vertical bool = false; backColor vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `RingSpin`: The frame is cut into concentric rings that spin like the dials of a combination lock, in alternating directions and blurred with speed, one after another from the center outward; each ring overshoots a little and locks into place on the incoming image (params: rings int = 6; square bool = false; turns int = 1; stagger float = 0.5; blur float = 0.6; settle float = 0.5 | gre, MIT)
+- `RingsWipe`: Concentric rings ripple out from the center and, one after another, each sweeps around like a clock hand in the opposite direction of its neighbors to reveal the incoming image, or fills across its width, with optional colored borders between the rings (params: count int = 6; center vec2 = vec2(0.5, 0.5); stagger float = 0.5; radial bool = false; borderWidth float = 0.008; borderColor vec4 = vec4(1.0, 1.0, 1.0, 1.0); smoothness float = 0.004 | gre, MIT)
+- `Ripple`: Ripples spread from the center while crossfading (params: amplitude float = 100.0; speed float = 50.0 | preview 0.5 | gre, MIT)
+- `Rolls`: The outgoing image rolls away around a corner, revealing the incoming one (params: type int = 0; RotDown bool = false | Mark Craig, MIT)
+- `RotateScaleFade`: The outgoing image spins and zooms while fading to the incoming one, over a background color (params: center vec2 = vec2(0.5, 0.5); rotations float = 1; scale float = 8; backColor vec4 = vec4(0.15, 0.15, 0.15, 1.0) | preview 0.15 | Fernando Kuteken, MIT)
+- `RotateScaleVanish`: The outgoing image spins and shrinks away over the incoming one (params: FadeInSecond bool = true; ReverseEffect bool = false; ReverseRotation bool = false | Mark Craig, MIT)
+- `RoughToFine`: Huge flat tilted squares in the incoming image's colors slap over the frame, then smaller ones tilted another way, and smaller still, layer on layer, until the heap of squares turns out to be the incoming image (params: big float = 1.0; kick float = 0.5 | preview 0.45 | gre, MIT)
+- `Runway`: As the outgoing image falls over backward onto a glossy floor and becomes the ground, the camera rises with it, looks down on it and travels over it toward the incoming image, which stands at its far edge mirrored in its surface, and tilts back up as the incoming image fills the frame (params: lift float = 0.7; reflection float = 0.35 | gre, MIT)
+- `SandDrift`: The outgoing picture turns into a sand drawing on a glowing light table; gusts of wind lift the grains, which drift and curl in eddies all over the frame and settle again into the incoming picture's sand drawing, which then takes its colours back (params: light vec4 = vec4(1.0, 0.78, 0.42, 1.0); sand vec4 = vec4(0.2, 0.11, 0.05, 1.0); drift float = 0.5; swirl float = 1.0 | preview 0.5 | gre, MIT)
+- `SandThrough`: An orbital sander wanders over the outgoing picture as if it were a painted board: the paint scuffs and dulls under the pad, then wears through to a ring of primer with the incoming picture underneath, and the worn patches spread and join until the whole board is sanded back (params: pad float = 0.17; seed float = 1.0; primer vec4 = vec4(0.93, 0.91, 0.86, 1.0) | gre, MIT)
+- `SawtoothWipe`: A wipe whose edge is a row of sharp, regular triangular teeth sweeps across the frame, or two toothed edges that start interlocked part from the middle like jaws opening (params: direction vec2 = vec2(1.0, 0.0); teeth int = 8; depth float = 1.0; jaws bool = false; smoothness float = 0.004 | gre, MIT)
+- `ScreenPrintWipe`: A squeegee sweeps back and forth across the frame four times, pushing a bead of ink ahead of its blade and printing the incoming image one halftone ink at a time, yellow, magenta, cyan then black, slightly out of register and streaky, until the layers settle into register and the dots melt into the full picture (params: dots float = 70.0; misregistration float = 0.01; grit float = 0.5 | gre, MIT)
+- `SequinStroke`: The picture becomes a field of overlapping reversible sequins; an unseen hand strokes across it in three sweeps from top to bottom, and the sequins under its round tip turn over in the direction of the stroke with a glint, showing the incoming picture on their backs, while those just outside each sweep lift and fall back (params: rows float = 16.0; sparkle float = 1.0 | gre, MIT)
+- `ShadowPlay`: The incoming picture is a shadow caster between three colored lamps and the outgoing picture: its shadow arrives huge, blurred and split into colored fringes, shrinks and sharpens into one crisp gray shadow on the outgoing picture, then front light catches the caster and it lights up in color, bright parts first (params: softness float = 1.0 | gre, MIT)
+- `Shatter`: The outgoing image cracks like a pane of glass from an impact point, then its shards break loose from the impact outward, tumbling in 3D and falling away with gravity to reveal the incoming image behind (params: center vec2 = vec2(0.5, 0.5); shards float = 6.0; gravity float = 1.0; seed float = 0.0 | lbl, MIT)
+- `Shoal`: The outgoing picture turns out to be a dense shoal of silvery fish, every fish carrying its patch of it; startled, they dart, flash and turn round in a wave from the middle outward, and their other flank is the incoming picture, which swims still and smooths flat (params: rows float = 8.0; shine float = 0.7; startle float = 0.6 | preview 0.52 | gre, MIT)
+- `Shockwave`:  (, )
+- `ShoreWash`: A thin sheet of water runs up over the outgoing image like the last of a wave on a beach, its lobed front edged with bubbly foam; it slows, stops just past the far edge and drains back, leaving the incoming image wet and glossy as it dries (params: direction vec2 = vec2(0.0, 1.0); foam float = 0.7; refraction float = 0.02; water vec4 = vec4(0.1, 0.6, 0.62, 0.4) | preview 0.15 | gre, MIT)
+- `Shred`: The outgoing image is cut into paper strips that drop away at uneven speeds, tilting as they fall, revealing the incoming image (params: strips int = 20; stagger float = 0.4; tilt float = 0.1; shadow float = 0.5 | gre, MIT)
+- `ShutterWipe`: A camera's focal-plane shutter fires across the frame, seen through the camera's gate: thin metal blades fan down from a tight stack above it until they overlap over the whole frame, then keep running down and stack below it, uncovering the incoming image from the top (params: blades int = 5; tilt float = 0.06; gate float = 0.035; color vec4 = vec4(0.09, 0.09, 0.1, 1.0) | gre, MIT)
+- `Simmer`: The outgoing picture comes to the boil like thick hot paint: glossy domes swell all over it and burst with a crater, a ring and a little jet, and each burst lets the incoming picture spill out and spread until the surface settles (params: density float = 3.6; gloss float = 0.7 | preview 0.4 | gre, MIT)
+- `SimpleFlip`: The outgoing image flips around the vertical axis into the incoming one (nwoeanhinnogaehr, MIT)
+- `SimpleZoom`: Zooms into the outgoing image, then fades to the incoming one (params: zoom_quickness float = 0.8 | 0gust1, MIT)
+- `SimpleZoomOut`: The incoming image zooms out into place while fading in (params: zoom_quickness float = 0.8; fade bool = true | preview 0.7 | Tianshuo, MIT)
+- `SketchDissolve`: The outgoing image fades back to blank paper while the incoming one is drawn on it in pencil, outlines first and then hatching in the shadows, before its shading and colors fill in until the picture is complete (params: lineWidth float = 1.5; edges float = 1.0; hatching float = 0.6; paper vec4 = vec4(0.96, 0.94, 0.89, 1.0); ink vec4 = vec4(0.16, 0.16, 0.2, 1.0) | gre, MIT)
+- `SkiTracks`: A row of unseen skiers drops into the outgoing picture from the top and carves linked S-turns down it, throwing up puffs of powder at every turn; each carve cuts a groove with a bright snow lip and the incoming picture at its bottom, and the tracks widen as they age until the whole slope is tracked out (params: spacing float = 0.26; powder float = 0.8; snow vec4 = vec4(0.96, 0.97, 1.0, 1.0); shade vec4 = vec4(0.55, 0.64, 0.82, 1.0) | gre, MIT)
+- `SkyLanterns`: The outgoing picture rounds into a paper lantern lit warmly from inside and drifts off into the dusk over the incoming picture, while little lanterns made of the same picture rise on both sides; as the last ones float away, day breaks on the incoming picture (params: dusk float = 0.85; glow float = 0.8; flame vec3 = vec3(1.0, 0.66, 0.28) | gre, MIT)
+- `SlashSplit`: A bright blade stroke slashes diagonally across the outgoing image with a flash, then the two cut halves slip along the cut in opposite directions and fly off the frame, casting soft shadows on the incoming image beneath (params: angle float = 25.0; separation float = 0.06; flash vec4 = vec4(1.0, 0.96, 0.88, 1.0); shadow vec4 = vec4(0.0, 0.0, 0.0, 0.45) | gre, MIT)
+- `SlideAwayRight`: The outgoing image slides to the right, uncovering a crossfade to the incoming one (lizhongjian, MIT)
+- `SlideProjector`: A slide projector changes slides: the outgoing picture is jerked up out of the frame, blurring as it leaves the focal plane, the bare lamp flickers on the screen for an instant, then the incoming picture drops in from the top, bounces and hunts for focus before it sharpens (params: bounce float = 0.5; defocus float = 0.5; flicker float = 0.5; lampColor vec4 = vec4(1.0, 0.95, 0.84, 1.0) | gre, MIT)
+- `Slides`: The outgoing image slides out, or the incoming one slides in, toward an edge, a corner or the center (params: type int = 0; In bool = false | Mark Craig, MIT)
+- `SlidingGrid`: Black lines slide in from the edges over the outgoing image and divide it into panels whose shapes sink, tone after tone, into flat colors; the lines keep shifting, the panels widening and narrowing, while the incoming image's colors pour across them, then its shapes surface out of the colors and the lines slide out (params: thickness float = 0.016; lineColor vec4 = vec4(0.04, 0.04, 0.04, 1.0); shift float = 0.7; vivid float = 0.8 | preview 0.25 | gre, MIT)
+- `Slipstream`: The outgoing image settles into flowing bands of its flat tones; a pale and a dark disc of the incoming image's colors glide past each other, the bands parting around them and taking the incoming colors in their wake, then the bands reshape into the incoming image (params: lanes float = 1.0; radius float = 0.19; vivid float = 1.5 | preview 0.45 | gre, MIT)
+- `SlitStretch`: The outgoing image is a sheet cut with rows of staggered slits that is pulled from both ends: it lengthens, the slits open into diamonds and the strands between them twist and thin out like expanded metal until only the incoming image is left behind (params: size float = 0.16; stretch float = 1.6; shading float = 0.7; neck float = 0.8; horizontal bool = false | gre, MIT)
+- `SlitThread`: A slit is cut across the middle of the outgoing image and the incoming image is pulled down through it from behind, bulging the old picture above the slit, then swings back up in front of it to cover the frame (params: sheet float = 0.84; depth float = 0.8 | gre, MIT)
+- `SlotReels`: The frame is cut into vertical reels that spin downward like drums, motion-blurred with speed, carrying the outgoing image then the incoming one, and stop one after another from left to right with a small mechanical bounce (params: reels int = 5; blur float = 0.6; stagger float = 0.45; bounce float = 0.5; separator vec4 = vec4(0.04, 0.04, 0.05, 1.0) | gre, MIT)
+- `SmokeDissolve`: Billowing smoke drifts in across the outgoing image, with lit tops, darker folds and wispy edges, and thickens until it covers the frame; as it thins out and drifts away, the incoming image shows through (params: direction vec2 = vec2(0.5, 0.1); scale float = 2.5; spread float = 0.4; softness float = 0.5; color vec4 = vec4(0.86, 0.86, 0.88, 1.0) | preview 0.2 | gre, MIT)
+- `SnakeBlockWipe`: Blocks switch to the incoming image one at a time, row after row from the top (or column after column from the left), each line running the opposite way to the one before, like a snake winding across the frame (params: grid ivec2 = ivec2(8, 6); vertical bool = false; smoothness float = 0.5 | gre, MIT)
+- `Snap`: The outgoing image spans the frame like a plank held at its sides: it sags in the middle under its own weight, a jagged crack runs up from the bottom, and the two halves snap apart, swing down around their outer top corners and drop out of the frame, revealing the incoming image under their shadow (params: sag float = 0.12; jaggedness float = 0.035; shadow vec4 = vec4(0.0, 0.0, 0.0, 0.5) | preview 0.5 | gre, MIT)
+- `Snapshot`: A camera flash freezes the outgoing image into a printed photo with a white border, which shrinks, tilts and drops out of the frame, revealing the incoming image behind it (params: tilt float = 0.35; border float = 0.04; flash float = 0.85; shadow float = 0.45; borderColor vec4 = vec4(0.96, 0.94, 0.89, 1.0) | gre, MIT)
+- `Snowflake`: A six-armed paper snowflake is cut out of the outgoing picture: the rest of the sheet drops away around it, its punched holes fall out, and the snowflake, still made of the picture, hangs by a thin tab from the top edge, swings and turns, then tears loose and falls, revealing the incoming picture (params: size float = 0.47 | gre, MIT)
+- `Soak`: A drop of water lands on the outgoing image as if it were a sheet of paper: a wet stain with a dark tide line spreads from it, the soaked paper turns see-through and cockles, sags into a bowl under its weight, then tears out in the middle and drops away, and the ragged hole follows the stain out to the edges onto the incoming image (params: center vec2 = vec2(0.45, 0.55); seeThrough float = 0.3; sag float = 0.6 | gre, MIT)
+- `SoapDrop`: A drop of soap touches the outgoing image, which floats on water like a skin: the skin rushes away from the drop and piles up into a glossy, wrinkled rim that is shoved out of the frame, leaving the incoming image under clear, rippling water (params: center vec2 = vec2(0.42, 0.56); crumple float = 0.8 | gre, MIT)
+- `SoapFilm`: The outgoing picture becomes a reflection on a soap film stretched across the frame: rainbow interference bands swirl over it in slow eddies that carry the reflection round with them, and as the film drains thin from the top it turns clear in patches, revealing the incoming picture behind it (params: swirl float = 0.4; iridescence float = 0.8 | gre, MIT)
+- `Somersault`: A tiny square of the incoming picture pops up in the outgoing one, then flips over its corner again and again, each flip landing a bigger square beside the last, so the squares spiral out like a Fibonacci tiling until the last huge flip covers the frame (params: lines float = 0.85; lineColor vec4 = vec4(1.0, 1.0, 1.0, 1.0); glow float = 0.25 | gre, MIT)
+- `SourceSink`: The incoming image wells up from one point as a round bubble while the outgoing one streams away along curved field lines and drains into a second point, both pictures flowing like a field between two charges (params: source vec2 = vec2(0.1, 0.5); sink vec2 = vec2(0.9, 0.5); flow float = 1.4; swirl float = 0.0; shading float = 0.6 | gre, MIT)
+- `Sparkler`: A crackling sparkler writes a looping joined-up line across the outgoing image; its glowing trail shows the incoming image, and the written loops swell and merge behind the spitting tip until they fill the frame (params: loops float = 5.0; sparks float = 1.0; sparkColor vec4 = vec4(1.0, 0.78, 0.4, 1.0) | gre, MIT)
+- `SpectralTrails`: The image whirls round and zooms while each color of the spectrum lives at a slightly different moment, red leading and violet trailing, so everything drags rainbow streaks; the swap itself runs through the spectrum, and the colors lock back into white light as the incoming image settles (params: lag float = 0.38; turn float = 0.5; zoom float = 1.5; vividness float = 0.7 | gre, MIT)
+- `Spectrum`: The outgoing picture is squeezed into a slit of light that a prism spreads out into a rainbow across the whole frame; then the rainbow is gathered back into white light, and it is the incoming picture (params: saturation float = 0.85; slit float = 0.2; bow float = 0.6 | preview 0.36 | gre, MIT)
+- `SpeedLines`: Comic-style speed lines shoot in from the edges of the frame toward a focus point as the outgoing image punches in; at the peak it cuts to the incoming image, which settles back as the lines retract to the edges (params: center vec2 = vec2(0.5, 0.5); lineColor vec4 = vec4(1.0, 1.0, 1.0, 1.0); density float = 110.0; focus float = 0.35; zoom float = 0.12 | gre, MIT)
+- `Sphere`: The outgoing image wraps itself onto a shaded ball that shrinks and rolls away, revealing the incoming image under its shadow (params: direction vec2 = vec2(1.0, 0.0); size float = 0.3; shading float = 0.6; shadow float = 0.5 | gre, MIT)
+- `SpinningTop`: The outgoing image curls round into a spinning top standing on its point, which whirls faster and faster with its picture streaking round it, wobbles, then skitters off out of the frame, uncovering the incoming image under its shadow (params: wobble float = 0.5; turns float = 7.0 | gre, MIT)
+- `SpiralBlockWipe`: Square blocks switch to the incoming image one after another along a rectangular spiral, from the border inward or from the center outward (params: grid ivec2 = ivec2(8, 6); inward bool = true; clockwise bool = true; smoothness float = 0.05 | gre, MIT)
+- `SpiralLines`: The outgoing picture is redrawn as one continuous spiral line winding inward on paper, thick in its darks and thin in its lights; the line thins to a hairline spiral from the center out, swells again into the shapes of the incoming picture and spreads back into the full photo (params: strokes float = 44.0; winding float = 4.0; ink vec4 = vec4(0.09, 0.1, 0.17, 1.0); paper vec4 = vec4(0.96, 0.94, 0.89, 1.0) | gre, MIT)
+- `SpiralWipe`: A spiral arm winds out from the center and widens to reveal the incoming image (params: turns float = 3.0; smoothness float = 0.05; clockwise bool = true | gre, MIT)
+- `SplatterWipe`: Splats of paint land one after another, each popping in with a spiky outline, flung droplets and a few drips running down, revealing the incoming image until they cover the frame (params: splats float = 4.0; spikiness float = 0.6; droplets float = 0.6; drips float = 0.5; rim float = 0.5; seed float = 3.0 | gre, MIT)
+- `SplitFlap`: The frame becomes a split-flap board: in each cell the top half of the outgoing image flips down on a hinge across the middle, cell after cell, its back bringing the bottom half of the incoming image (params: size ivec2 = ivec2(8, 6); stagger float = 0.6; randomness float = 0.3; flaps int = 1; gap float = 0.004; perspective float = 0.35; shading float = 0.4; background vec4 = vec4(0.0, 0.0, 0.0, 1.0) | preview 0.5 | gre, MIT)
+- `SplitSlideInHorizontal`: The incoming image slides in as two halves moving horizontally in opposite directions (params: reverse bool = false | OllyOllyOlly, MIT)
+- `SplitSlideInOutHorizontal`: The halves of both images slide horizontally in opposite directions, out and in at once (params: reverse bool = false | OllyOllyOlly, MIT)
+- `SplitSlideInOutVertical`: The halves of both images slide vertically in opposite directions, out and in at once (params: reverse bool = false | OllyOllyOlly, MIT)
+- `SplitSlideInVertical`: The incoming image slides in as two halves moving vertically in opposite directions (params: reverse bool = false | OllyOllyOlly, MIT)
+- `SplitSlideOutHorizontal`: The outgoing image slides out as two halves moving horizontally in opposite directions (params: reverse bool = false | OllyOllyOlly, MIT)
+- `SplitSlideOutVertical`: The outgoing image slides out as two halves moving vertically in opposite directions (params: reverse bool = false | OllyOllyOlly, MIT)
+- `SpotlightWipe`: The stage lights go down on the outgoing image and a soft oval spotlight searches across it along a curved path, comes to rest and lights the incoming image inside it, then widens until the stage lights come back up on the incoming image (params: center vec2 = vec2(0.5, 0.5); size float = 0.3; darkness float = 0.85; warmth vec3 = vec3(1.0, 0.93, 0.8) | preview 0.7 | gre, MIT)
+- `SquaresWipe`: Squares grow along a diagonal sweep to reveal the incoming image (params: squares ivec2 = ivec2(10,10); direction vec2 = vec2(1.0, -0.5); smoothness float = 1.6 | preview 0.5 | gre, MIT)
+- `Squeeze`: The outgoing image is squeezed into a line with color separation, revealing the incoming one (params: colorSeparation float = 0.04 | gre, MIT)
+- `StarTrails`: The outgoing image starts to turn around a pole like the night sky in a long exposure: its lights leave trails that lengthen into concentric arcs over the smeared image, their colors change to those of the incoming image along the arcs, and the trails catch up into the sharp incoming image (params: turn float = 1.0; density float = 1.0; glow float = 1.0; pole vec2 = vec2(0.5, 0.58) | gre, MIT)
+- `StarWipe`: A growing star reveals the incoming image (params: border_thickness float = 0.01; star_rotation float = 0.75; border_color vec4 = vec4(1.0); star_center vec2 = vec2(0.5) | Ben Lucas, MIT)
+- `StaticFade`: Cuts to the incoming image halfway, hidden behind a burst of TV static (Ben Lucas, MIT)
+- `StaticWipe`: A wipe from top to bottom with a band of TV static at its edge (params: u_transitionUpToDown bool = true; u_max_static_span float = 0.5 | Ben Lucas, MIT)
+- `Steamroll`: The incoming picture arrives wound on a heavy roller that rolls across the outgoing one from left to right, pressing it down and bunching it up in its shadow just ahead of its contact line, and lays the incoming picture down flat behind it as it unrolls (params: radius float = 0.15; press float = 0.7 | gre, MIT)
+- `StereoViewer`: Both images shrink into rounded cards that swap, like a stereo viewer toy (params: zoom float = 0.88; corner_radius float = 0.22 | Ted Schundler, BSD 2 Clause)
+- `StickySplit`: The outgoing image is pulled apart down the middle like melted cheese: the halves part slowly while the picture between them stretches into a gooey web, which opens into glossy strings that thin out, sag and snap one by one, until the halves slide off and leave the incoming image (params: strings float = 20.0; sag float = 0.7; gloss float = 0.7; seed float = 0.0 | gre, MIT)
+- `StopMotion`: The outgoing image is a paper cutout that jerks off the frame in choppy stop-motion steps, with a tiny new tilt and offset each step and a drop shadow, while the incoming cutout jerks in the same way and lands (params: steps int = 12; jitter float = 0.5; shadow float = 0.5; backColor vec4 = vec4(0.80, 0.71, 0.56, 1.0); rimColor vec4 = vec4(0.97, 0.96, 0.93, 1.0) | gre, MIT)
+- `Stratify`: The outgoing image separates by its own brightness like oil and water: its light shapes float up out of the frame as one cut-out layer while its dark shapes sink down as another, both keeping their outlines and casting soft shadows, revealing the incoming image between them (params: shadow float = 0.5; softness float = 0.04 | gre, MIT)
+- `Streamgraph`: The outgoing picture turns into the stacked layers of an area chart: wavy streams of the incoming picture swell up between its layers and squeeze them thinner while the layer borders undulate like live data, until the incoming streams fill the frame (params: swell float = 0.9; line float = 0.012; lineColor vec4 = vec4(0.97, 0.96, 0.93, 1.0) | gre, MIT)
+- `StretchSlide`: The outgoing image stretches out long as it shoots away to one side, pulling in the incoming one squashed behind it, which overshoots and springs back to its shape (params: direction vec2 = vec2(-1.0, 0.0); stretch float = 0.6; bounce float = 0.6 | gre, MIT)
+- `StripDatamoshGlitch`: A datamosh glitch: torn strips, chroma shifts and scan noise drag the outgoing image into the incoming one (params: strength float = 1.0; horizontalBars float = 42.0; verticalSlits float = 18.0; tear float = 0.18; chroma float = 0.032; residue float = 0.62; noiseAmount float = 0.16; scanAmount float = 0.13; flashAmount float = 0.20 | bread, MIT)
+- `StrobeToss`: The incoming image is tossed in as a small card that flies along an arc over the outgoing image and lands full frame, lit by a strobe: every flash freezes a crisp copy of the card where it was, so a trail of pictures records its flight (params: flashes int = 7; pop float = 0.5; dim float = 0.35; border vec4 = vec4(0.96, 0.95, 0.92, 1.0) | gre, MIT)
+- `Subdivide`: The outgoing image is cut in quick beats like a sheet under a guillotine, each piece cut again across its longer side at its own uneven point and pushed apart into floating cards, then the cards flip over one by one to the incoming image and the cuts close back in reverse order (params: gap float = 0.05; shadow float = 0.5; background vec4 = vec4(0.8, 0.8, 0.78, 1.0) | preview 0.6 | gre, MIT)
+- `SunDisc`: The outgoing image's tones draw together into nested flat discs around its brightest place, like a paper sun; the sun swings over the frame to where the incoming image is brightest, taking its colors from the heart outward, then the incoming image spreads from the sun to the corners (params: size float = 1.0; vivid float = 1.4 | preview 0.45 | gre, MIT)
+- `Supergraphic`: The outgoing image's flat tones straighten into one big S of parallel stripes that slowly turns; round-headed stripes of the incoming image's colors race along the S, each at its own start, then the stripes bend into the incoming image (params: stripe float = 1.0; vivid float = 1.5 | preview 0.45 | gre, MIT)
+- `Swap`: The two images swap places in 3D, with a floor reflection (params: reflection float = 0.4; perspective float = 0.2; depth float = 3.0 | gre, MIT)
+- `Swell`: Points of light all over the outgoing image swell into flat, crisp discs of their own colors, the brightest first and on top, until it is a pile of big soft-colored confetti; the incoming image's lights swell up through them, and inside each one the sharp picture swells in turn until it fills the frame (params: radius float = 0.11; order float = 0.6 | preview 0.45 | gre, MIT)
+- `Swim`: The outgoing image turns into a fish and swims out of the frame head first: its body narrows into a forked tail, a bending wave runs from its head to its tail and swings wider beat by beat, lighting and shading its flanks as it bends and driving it faster until it is gone, revealing the incoming image under its soft shadow (params: swing float = 0.12; beats float = 2.5; taper float = 0.65; shading float = 0.7 | gre, MIT)
+- `Swirl`: The image twists into a round swirl around the center that peaks mid-way, where the outgoing image dissolves into the incoming one, then untwists (params: strength float = 1.0; radius float = 0.9; center vec2 = vec2(0.5, 0.5) | Sergey Kosarevsky, MIT)
+- `Tableau`: The outgoing image parts like a theater tableau curtain: each half is drawn up and out toward its top corner, opening a high rounded arch while the fabric gathers into pleats fanning toward the corners, then the two swags fly up out of the frame (params: folds float = 6.0; shading float = 0.7; hitch float = 0.6 | gre, MIT)
+- `TangentMotionBlur`: The outgoing image is flung away along a curve with motion blur (chenkai, MIT)
+- `ThreeInks`: The outgoing image is reduced to three flat inks that overprint, light and dark, warm and cool, green and purple; one after another their shapes snap into a slanted plane, a disc and a band, which glide and turn through each other while they take the incoming image's colors, then break one after another into its shapes (params: vivid float = 1.0; size float = 1.0 | gre, MIT)
+- `TidalBands`: From one corner on, the outgoing image's shapes comb out into bold wavy stripes of its own flat colors that stream steadily across the frame; the stripes take the incoming image's colors one after another, then pile up into its shapes from the same corner on (params: stripes float = 2.2; swing float = 0.12; vivid float = 1.4 | gre, MIT)
+- `TigerEye`: The outgoing image turns into the silky, wavy fibers of a polished stone; as the stone tilts, a band of light travels along the bends of the fibers, which show the incoming image once it has passed, and smooth into it (params: strength float = 1.0; fibers float = 62.0 | preview 0.5 | gre, MIT)
+- `TileBlast`: The outgoing image breaks into square tiles that blast toward the viewer from a point, the nearest ones first, each one tumbling and growing in perspective as it flies out past the frame, uncovering the incoming image behind them (params: rows int = 6; center vec2 = vec2(0.5, 0.5); spin float = 0.6; shading float = 0.6 | gre, MIT)
+- `TileConveyor`: Gaps open between the tiles of the outgoing image over a track that winds through every tile; the tiles glide along it like a train, the outgoing ones leaving at the bottom right while the incoming ones enter at the bottom left and wind through the frame until they settle in place (params: order int = 2; gap float = 0.26; shading float = 0.6; tray vec4 = vec4(0.11, 0.11, 0.13, 1.0); track vec4 = vec4(0.62, 0.6, 0.55, 1.0) | gre, MIT)
+- `TileRings`: The image is cut into tiles that ride concentric rectangular rings like the dials of a combination lock: the rings turn a quarter of the way round in alternating directions, the tiles turning the corners like links of a chain, then the tiles flip over to the incoming image in a ripple running round each ring, and the rings turn back until every tile clicks home (params: rings int = 3; stagger float = 0.15; shadow float = 0.5; backColor vec4 = vec4(0.1, 0.1, 0.11, 1.0) | gre, MIT)
+- `TileShuffle`: The frame is cut into tiles that swap places in pairs, round after round along the rows then along the columns, one tile of each pair lifting to swing over the other with a soft shadow; each tile turns to the incoming image during one of its swaps, so the incoming picture arrives scrambled and the last rounds sort it out (params: tiles int = 5; gap float = 0.05; shadow float = 0.55; tray vec4 = vec4(0.07, 0.07, 0.08, 1.0) | gre, MIT)
+- `TilesWave`: The incoming image is revealed tile by tile in a diagonal wave (params: tileCount ivec2 = ivec2(8, 8); flipX bool = true; flipY bool = false | numb3r23, MIT)
+- `Tinsel`: The outgoing image becomes a shimmering tinsel curtain of thin vertical strands swung by a breeze; each strand twists half a turn on its own, glinting as it turns edge-on, the twist climbing from the bottom ends to the top, until every strand shows the incoming image on its back (params: strands float = 90.0; sway float = 0.5; glintColor vec4 = vec4(1.0, 0.95, 0.85, 1.0) | gre, MIT)
+- `Toggles`: The picture becomes a grid of cards; pressing a card turns it over together with its four neighbours in a plus shape, some cards flipping back to the outgoing picture on the way, until eight presses later every card shows the incoming picture (params: flip float = 0.08; background vec4 = vec4(0.06, 0.06, 0.07, 1.0) | gre, MIT)
+- `TonalHills`: The outgoing image slumps from the sky down into layered hills of its own flat colors; as the view travels over them, the hills turn one after another, from the farthest to the nearest, into those of the incoming image, which then grows out of the ground up to the sky (params: waves float = 0.04; travel float = 1.0; vivid float = 1.4 | gre, MIT)
+- `ToneBurst`: The brightest parts of the outgoing image burst into flat vivid color, and a run of five colors pours down through its tones from light to dark; the contours bend into the shapes of the incoming image, whose lights open first and whose shadows close the run (params: color1 vec4 = vec4(1.0, 0.86, 0.3, 1.0); color2 vec4 = vec4(1.0, 0.42, 0.3, 1.0); color3 vec4 = vec4(0.86, 0.16, 0.5, 1.0); color4 vec4 = vec4(0.36, 0.16, 0.62, 1.0); color5 vec4 = vec4(0.1, 0.5, 0.75, 1.0); spread float = 0.3; softness float = 0.03 | gre, MIT)
+- `TopBottom`: The outgoing image shrinks away upward while the incoming one slides in from the bottom (zhmy, MIT)
+- `Torsion`: Twisting waves run out from the center, each ring of the outgoing image rocking against the next until its shapes stretch into circles of flame-like tongues; the incoming image comes in along the rings, which widen until they meet, and the rocking dies down on it (params: rings float = 5.0; turn float = 0.7 | gre, MIT)
+- `Treemap`: Thin gutters split the outgoing picture into a treemap of tiles; in each tile a block of the incoming picture grows in from one side and squeezes the old one out while the tile borders slide into a new layout, until the incoming picture fills every tile and the gutters close (params: gutter float = 0.016; gutterColor vec4 = vec4(0.97, 0.96, 0.93, 1.0) | gre, MIT)
+- `TriangleFlip`: The image is cut into a mosaic of triangles that turn over in perspective in a wave spreading from a point, each one rolling away from it about one of its three axes, catching a glint of light and casting a soft shadow, and showing its part of the incoming image on its back (params: rows int = 6; center vec2 = vec2(0.0, 1.0); stagger float = 0.75; shading float = 0.6 | gre, MIT)
+- `TripleMatch`: The outgoing picture becomes a board of square tiles; groups of three tiles in a row flash and pop, the tiles above drop into the gaps with a little bounce and tiles of the incoming picture fall in from the top, round after round, until the board is all incoming picture (params: flash float = 0.8; boardColor vec4 = vec4(0.07, 0.07, 0.09, 1.0) | gre, MIT)
+- `TruchetWipe`: A grid of square tiles, each holding two quarter-circle arcs, links into long winding paths; starting from the middle and spreading outward, the paths are drawn as thin lines of the incoming image, then thicken into bands with a dark outline and a soft shadow until they merge over the whole frame (params: cells float = 8.0; outline float = 0.6; spread float = 0.75 | gre, MIT)
+- `Tumble`: The outgoing image is thrown away like a rigid card, tumbling end over end with a slight spin as it flies off into the distance in perspective, its darker back showing on every flip and its soft shadow shrinking on the incoming image behind it (params: flips float = 2.0; spin float = 0.15; direction vec2 = vec2(0.0, 0.3); perspective float = 0.6; shading float = 0.7 | gre, MIT)
+- `Tunnel`: The camera flies down a tunnel lined with the outgoing image toward the incoming one, which opens at its far end and grows to fill the frame (params: speed float = 6.0; twist float = 0.5 | gre, MIT)
+- `TvLostSignal`: A crossfade with drifting tracking lines and tearing, like a TV losing its signal (mernking (gitlab.com/Godswork), MIT)
+- `TvRoll`: The outgoing image rolls faster and faster, like an old TV losing its vertical hold, then the roll slows down and locks on the incoming image (params: rolls int = 3; barHeight float = 0.12; barColor vec4 = vec4(0.0, 0.0, 0.0, 1.0) | gre, MIT)
+- `TvStatic`: Cuts to full-screen TV static, then to the incoming image (params: offset float = 0.05 | Brandon Anzaldi, MIT)
+- `TvTurnOff`: The outgoing image collapses into a glowing line and a dot, like an old TV turned off, then the incoming image powers on from the dot (params: color vec4 = vec4(0.0, 0.0, 0.0, 1.0); glow float = 1.0 | preview 0.1 | gre, MIT)
+- `TwinDragons`: The grains of the outgoing image join in pairs, and the pairs in pairs, each time growing into a bigger dragon-shaped patch of flat color with the same ragged outline at every size, until a few huge interlocked dragons fill the frame; they are repainted along their own curl and split back down into the incoming image (params: cells float = 120.0; vividness float = 0.6 | preview 0.5 | gre, MIT)
+- `Umbrella`: Seen from above, an umbrella made of the incoming picture pops open over the outgoing one: a furled star of pleats spins as its ribs spread and stretch the fabric into taut shaded panels with a scalloped hem and a soft shadow, then the canopy rises toward the camera and flattens out to fill the frame (params: ribs int = 8; shading float = 0.7; spin float = 1.6; metal vec4 = vec4(0.8, 0.78, 0.74, 1.0) | gre, MIT)
+- `Unbox`: The incoming image is tossed in folded up as an open card box, its middle the floor and its borders the walls, lands with a small bounce after its shadow, then its walls fall open flat one pair after the other, each with a bounce, until the unfolded sheet covers the frame (params: depth float = 0.22; perspective float = 0.6; shading float = 0.6; paper vec4 = vec4(0.93, 0.91, 0.86, 1.0) | gre, MIT)
+- `Undercover`: The incoming picture turns up tiny inside the outgoing one, wearing its colors so that no edge shows; it hops closer, crouches, hops again and leaps into the whole frame, then drops the disguise as its true colors spread from the middle (params: size float = 0.34; bounce float = 0.5 | gre, MIT)
+- `Undulate`: Waves run along the contours of the outgoing image as if every tone were swaying on its own beat; the contours bend to the shapes of the incoming image, which takes over crest by crest as the waves calm down (params: swing float = 0.1; waves float = 18.0 | preview 0.5 | gre, MIT)
+- `UndulatingBurnOut`: A circle with a wavy edge burns out from the center to reveal the incoming image (params: smoothness float = 0.03; center vec2 = vec2(0.5); color vec4 = vec4(0.0, 0.0, 0.0, 1.0) | pthrasher, MIT)
+- `Unstack`: The outgoing image is a stack of horizontal bands with the incoming image stacked on top of it, out of frame: bands are yanked out sideways one at a time in a shuffled order, and each time everything above drops into the gap with a small bounce, so the incoming image comes down into the frame in beats (params: bands int = 6; bounce float = 0.5; slot vec4 = vec4(0.1, 0.095, 0.09, 1.0) | gre, MIT)
+- `Unstir`: The outgoing picture is a liquid that whirls stir one after another, stretching it into curls, ribbons and fine marbled filaments; the filaments take the colors of the incoming picture and the stirring undoes itself, curl by curl, until the incoming picture is whole (params: stir float = 7.0; size float = 0.28 | gre, MIT)
+- `Vaporize`: The outgoing image goes up in smoke: from one side, the picture itself turns to vapour that rises over what is still intact, curls into wisps and pales as it thins out, revealing the incoming image underneath (params: direction vec2 = vec2(0.0, 1.0); rise float = 0.4; swirl float = 0.6; color vec4 = vec4(0.92, 0.92, 0.94, 1.0) | gre, MIT)
+- `Venn`: Three translucent colored circles pop onto the outgoing picture one after another and slide together into a Venn diagram; where all three overlap the incoming picture shows, and that middle lens swells until it fills the frame (params: tint float = 0.65; color1 vec4 = vec4(1.0, 0.25, 0.6, 1.0); color2 vec4 = vec4(0.2, 0.95, 0.5, 1.0); color3 vec4 = vec4(0.3, 0.45, 1.0, 1.0) | preview 0.6 | gre, MIT)
+- `VerticalClose`: The incoming image closes in from the left and right edges toward the middle (preview 0.6 | martiniti, MIT)
+- `VerticalOpen`: The incoming image opens from a line in the middle toward the left and right edges (martiniti, MIT)
+- `VhsTracking`: Tape-tracking bands of white snow roll down the frame, tearing the lines around them, with smeared color, wobbling lines, a jittering strip at the bottom and a dropout flash, as the incoming image is recorded over the outgoing one under the densest band (params: bands int = 3; noise float = 0.6; bleed float = 0.5; wobble float = 0.5 | gre, MIT)
+- `ViscousFingers`: The incoming image is pushed into the outgoing one like air into oil squeezed between two glass plates: a bubble grows into a few rounded fingers that keep splitting in two at their tips, shoving the old picture aside into thin glossy threads, until the fingers swell and close the last gaps (params: center vec2 = vec2(0.5, 0.5); fingers int = 5 | gre, MIT)
+- `Vortex`: The outgoing image breaks into hundreds of small squares that a tornado carries away along a spiral around the center, from the eye outward, uncovering the incoming image (params: grid int = 24; center vec2 = vec2(0.5, 0.5); spin float = 1.0; randomness float = 0.2 | gre, MIT)
+- `WarpSpeed`: The camera jumps to light speed: star streaks shoot out from the center and stretch longer and longer while the outgoing image is pulled into a radial smear, then after a flash the incoming image emerges from the center as the streaks shrink back (params: center vec2 = vec2(0.5, 0.5); streaks float = 160.0; streakColor vec4 = vec4(0.78, 0.88, 1.0, 1.0); strength float = 0.6; flash float = 0.5 | gre, MIT)
+- `WaterDrop`: A drop falls into the image like into still water: round ripples spread out from where it hits, bending the image with glints on their slopes, the incoming image shows up inside the leading ripple, and the water calms down (params: amplitude float = 30; speed float = 30; center vec2 = vec2(0.5, 0.5); refraction float = 0.015; highlight float = 0.5 | Paweł Płóciennik, MIT)
+- `WaterWindow`: Seen from under water, the surface mirrors the outgoing picture everywhere except in a trembling round window where the light gets through, and there the whole incoming picture is crammed; waves tear the rim of the window into drifting islands as it widens until the surface is all open and calm (params: waves float = 1.0; dispersion float = 0.035; tint float = 0.6 | gre, MIT)
+- `WatercolorDissolve`: The outgoing image is washed off into wet paper, then the incoming one is painted in watercolor: pale washes spread first, blooming where the paint is still wet and drying with darker edges and grainy pigment, then deeper glazes go on, darkest tones first, until the picture is complete (params: edges float = 0.6; blooms float = 0.5; granulation float = 0.5; paper vec4 = vec4(0.98, 0.96, 0.92, 1.0) | gre, MIT)
+- `WaterfallWipe`: Blocks of the incoming image pour down from above the frame column after column, like a waterfall: in each column they fall one behind the other, land with a small bounce and stack up from the bottom, casting soft shadows on the outgoing image until the stack fills the frame (params: columns int = 10; stagger float = 0.45; bounce float = 0.5; shadow float = 0.5; reverse bool = false | gre, MIT)
+- `WaveWipe`: A breaking wave crashes across the frame, its lip curling over in front of its face and throwing foam and spray ahead, its shadow darkening the outgoing image; the incoming image is left behind it, tinted and bent by the water, clearing as the wave passes (params: direction vec2 = vec2(1.0, 0.0); curl float = 0.3; foam float = 0.6; refraction float = 0.04; water vec4 = vec4(0.05, 0.36, 0.46, 0.75); foamColor vec4 = vec4(1.0, 1.0, 1.0, 1.0) | gre, MIT)
+- `WedgeWipe`: Two hands sweep away from each other around the center, opening a widening wedge that reveals the incoming image (params: angle float = 0.0; smoothness float = 0.01; center vec2 = vec2(0.5) | gre, MIT)
+- `WhipPan`: A fast camera pan that streaks both images with motion blur, the incoming one arriving from the opposite side (params: direction vec2 = vec2(-1.0, 0.0); blur float = 0.4 | gre, MIT)
+- `WhipSpin`: The camera rolls faster and faster around the center of the frame, streaking the outgoing image in a spin blur, then the incoming one takes over mid-spin and slows to a stop (params: turns float = 1.0; blur float = 0.5; chroma float = 0.6; zoom float = 0.25 | gre, MIT)
+- `WhipTilt`: The camera tilts fast from the outgoing image to the incoming one, set edge to edge at an angle above it, streaking both in perspective with a vertical motion blur (params: down bool = false; blur float = 0.5; chroma float = 0.5; perspective float = 0.7 | gre, MIT)
+- `Whirl`: Squares open one inside another out of the middle of the frame, each turned a little more than the last and showing one of the two images in turn, as small and as turned as the square itself, so their corners wind into spiral arms; they keep growing until the last one straightens up into the whole incoming image (params: squares float = 7.0; twist float = 0.3; shadow float = 0.5 | gre, MIT)
+- `Whirlwind`: A whirlwind crosses the frame from left to right: it winds the outgoing image into a spiral around its eye and draws it inward as it passes, and leaves the incoming image in its wake, which unwinds and straightens out behind it (params: turns float = 1.6; size float = 0.32 | gre, MIT)
+- `Whittle`: Straight cuts are scored across the outgoing image one after another, and each time the piece beyond the cut lifts and slides away along it, whittling the image down to a small polygon that slides off last and uncovers the incoming image (params: cuts int = 5; score vec4 = vec4(1.0, 0.97, 0.9, 0.85); shadow vec4 = vec4(0.0, 0.0, 0.0, 0.45) | gre, MIT)
+- `Wind`: A ragged left-to-right wipe, as if the image was blown away by the wind (params: size float = 0.2; reversed bool = false | gre, MIT)
+- `WindowBlinds`: A crossfade through horizontal window blinds (Fabien Benetou, MIT)
+- `WindowSlices`: The incoming image appears through vertical slices that widen (params: count float = 10.0; smoothness float = 0.5 | gre, MIT)
+- `Wormhole`: A small glass-like sphere opens in the outgoing picture and bends the scene around it, with the incoming world visible inside; the camera falls through its mouth and comes out into the incoming picture (params: swirl float = 0.5; ring float = 0.6 | gre, MIT)
+- `Wrench`: The outgoing picture is a tray of stuck tiles that is wrenched: its two ends twist against each other in 3D while cracks run out along the joints, it snaps back flat, and the loosened tiles tip out one after another and fall out of the frame, uncovering the incoming picture (params: rows int = 4; twist float = 0.75; shading float = 0.6 | preview 0.7 | gre, MIT)
+- `XorSquares`: Small squares in flat colors of the incoming image run out along diagonals, double into bigger squares, then bigger ones, the same motif repeating at every size all over the frame, and the image itself follows with the same march (params: cells float = 32.0; spacing float = 0.5 | gre, MIT)
+- `XorWipe`: Discs grow one after another from five points across the frame and every disc edge flips what it passes over, so crescents and lenses of the two images alternate until the last disc sweeps the frame onto the incoming image (params: rim float = 0.06 | gre, MIT)
+- `ZoomInCircles`: Concentric rings of the outgoing image zoom at different speeds before revealing the incoming one (dycm8009, MIT)
+- `ZoomInOut`: Zooms into the outgoing image until it blurs into a flat color, then out to the incoming one (OllyOllyOlly, MIT)
+- `ZoomWipeLeft`: Zooms into the outgoing image, then the incoming one wipes in from right to left (params: zoom_quickness float = 0.8 | preview 0.75 | Handk, MIT)
+- `ZoomWipeRight`: Zooms into the outgoing image, then the incoming one wipes in from left to right (params: zoom_quickness float = 0.8 | preview 0.75 | Handk, MIT)

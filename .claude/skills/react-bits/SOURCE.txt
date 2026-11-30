@@ -1,0 +1,2 @@
+Source: https://github.com/DavidHDev/react-bits (commit 8252a56, 2026-11-28), MIT + Commons Clause, David Haz.
+SKILL.md written for this skill set. references/catalog.md = public/llms.txt up to (not including) the React Bits Pro sections.

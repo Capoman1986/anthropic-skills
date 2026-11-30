@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holo card example</title>
+<!-- Serve the "source" folder as the web root: the stylesheets load textures from /img/... -->
+<link rel="stylesheet" href="/css/cards/base.css">
+<link rel="stylesheet" href="/css/cards.css">
+<link rel="stylesheet" href="/css/cards/rainbow-holo.css">
+<link rel="stylesheet" href="/css/cards/secret-rare.css">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; gap: 48px;
+         grid-auto-flow: column; background: hsl(220 7% 16%); }
+  .card { width: min(300px, 70vw); }
+  .card__rotator { border: 0; padding: 0; background: none; cursor: pointer; }
+</style>
+</head>
+<body>
+  <!-- data-rarity picks the foil; "rare rainbow" and "rare secret" cover the whole card -->
+  <div class="card interactive" data-rarity="rare rainbow" data-supertype="pokémon" data-subtypes="basic">
+    <div class="card__translater">
+      <button class="card__rotator" aria-label="Welcome card">
+        <div class="card__front">
+          <img src="welcome-card.svg" alt="Welcome card: 15% off your first visit" width="660" height="921">
+          <div class="card__shine"></div>
+          <div class="card__glare"></div>
+        </div>
+      </button>
+    </div>
+  </div>
+  <div class="card interactive" data-rarity="rare secret" data-supertype="pokémon" data-subtypes="basic">
+    <div class="card__translater">
+      <button class="card__rotator" aria-label="Discount card">
+        <div class="card__front">
+          <img src="welcome-card.svg" alt="Discount card" width="660" height="921">
+          <div class="card__shine"></div>
+          <div class="card__glare"></div>
+        </div>
+      </button>
+    </div>
+  </div>
+<script type="module">
+  import { initHoloCard } from './holo-card.js';
+  document.querySelectorAll('.card').forEach((c) => initHoloCard(c));
+</script>
+</body>
+</html>
