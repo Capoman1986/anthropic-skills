@@ -1,0 +1,2 @@
+Source: https://github.com/dickwu/apple-design-skill (commit ab027f0, MIT, Peilin Wu)
+Change: frontmatter name apple-design -> apple-look (avoid clash with apple-motion)

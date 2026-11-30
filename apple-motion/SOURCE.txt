@@ -1,0 +1,2 @@
+Source: https://github.com/emilkowalski/skills/tree/main/skills/apple-design (commit cdc447a, MIT, Emil Kowalski)
+Change: frontmatter name apple-design -> apple-motion (avoid clash with apple-look)
